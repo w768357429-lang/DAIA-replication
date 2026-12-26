@@ -1,0 +1,44 @@
+{
+  "description": "Cold-start pooled statistics over independent runs; exact repeated cells from one shared model/snapshot are counted once.",
+  "n_cells_reported": 12,
+  "n_independent_runs": 10,
+  "dropped_shared_cells": [
+    "dp|frcnn|uniform",
+    "neus|frcnn|uniform"
+  ],
+  "kept_settings": [
+    "dp|yolov8n|longtail",
+    "dp|yolov8n|uniform",
+    "dp|yolov8s|longtail",
+    "dp|yolov8s|uniform",
+    "dp|frcnn|longtail",
+    "neus|yolov8n|longtail",
+    "neus|yolov8n|uniform",
+    "neus|yolov8s|longtail",
+    "neus|yolov8s|uniform",
+    "neus|frcnn|longtail"
+  ],
+  "mean_gain": 0.352283,
+  "sd_across_runs": 0.05972,
+  "min_gain": 0.265,
+  "max_gain": 0.435633,
+  "bootstrap_ci95_over_runs": [
+    0.317824,
+    0.388077
+  ],
+  "n_positive_runs": 10,
+  "sign_test_two_sided_p": 0.00195312,
+  "sign_flip_permutation_two_sided_p": 0.00195312,
+  "seed_level_sign_flip_mc_p": 1e-05,
+  "n_seed_level_gains": 30,
+  "mean_eta": 0.92057,
+  "median_eta": 0.94196,
+  "eta_min": 0.694316,
+  "eta_max": 0.986282,
+  "eta_bootstrap_ci95_over_runs": [
+    0.863415,
+    0.959878
+  ],
+  "gain_over_seed_sd_min": 7.1035,
+  "gain_over_seed_sd_max": 48.8616
+}

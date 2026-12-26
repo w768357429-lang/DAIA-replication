@@ -1,0 +1,224 @@
+[
+ {
+  "budget": 0.366,
+  "thr_naive": 0.7666803002357483,
+  "thr_rho": 0.1783466346656062,
+  "thr_cnt": 0.1909463256597519,
+  "naive": {
+   "f1": 0.3722,
+   "recall": 0.229,
+   "precision": 0.9941,
+   "fp_per_img": 0.003,
+   "thr": 0.7667
+  },
+  "rho": {
+   "f1": 0.7402,
+   "recall": 0.8089,
+   "precision": 0.6823,
+   "fp_per_img": 0.848,
+   "thr": 0.1783
+  },
+  "count": {
+   "f1": 0.7452,
+   "recall": 0.7967,
+   "precision": 0.7,
+   "fp_per_img": 0.768,
+   "thr": 0.1909
+  },
+  "budget_on_test": {
+   "f1": 0.7416,
+   "recall": 0.6843,
+   "precision": 0.8093,
+   "fp_per_img": 0.363,
+   "thr": 0.2922
+  },
+  "dataset": "neus",
+  "round": 0,
+  "seed": "_s0"
+ },
+ {
+  "budget": 0.366,
+  "thr_naive": 0.7308305501937866,
+  "thr_rho": 0.16264589925467332,
+  "thr_cnt": 0.17395196855068207,
+  "naive": {
+   "f1": 0.4416,
+   "recall": 0.2846,
+   "precision": 0.9859,
+   "fp_per_img": 0.009,
+   "thr": 0.7308
+  },
+  "rho": {
+   "f1": 0.7207,
+   "recall": 0.8008,
+   "precision": 0.6552,
+   "fp_per_img": 0.948,
+   "thr": 0.1626
+  },
+  "count": {
+   "f1": 0.7273,
+   "recall": 0.7967,
+   "precision": 0.6689,
+   "fp_per_img": 0.887,
+   "thr": 0.174
+  },
+  "budget_on_test": {
+   "f1": 0.7351,
+   "recall": 0.6748,
+   "precision": 0.8071,
+   "fp_per_img": 0.363,
+   "thr": 0.3057
+  },
+  "dataset": "neus",
+  "round": 0,
+  "seed": "_s1"
+ },
+ {
+  "budget": 0.366,
+  "thr_naive": 0.7102640271186829,
+  "thr_rho": 0.1839971422889807,
+  "thr_cnt": 0.18923911452293396,
+  "naive": {
+   "f1": 0.4043,
+   "recall": 0.2534,
+   "precision": 1.0,
+   "fp_per_img": 0.0,
+   "thr": 0.7103
+  },
+  "rho": {
+   "f1": 0.7199,
+   "recall": 0.7696,
+   "precision": 0.6762,
+   "fp_per_img": 0.829,
+   "thr": 0.184
+  },
+  "count": {
+   "f1": 0.7229,
+   "recall": 0.7669,
+   "precision": 0.6836,
+   "fp_per_img": 0.799,
+   "thr": 0.1892
+  },
+  "budget_on_test": {
+   "f1": 0.7388,
+   "recall": 0.6802,
+   "precision": 0.8084,
+   "fp_per_img": 0.363,
+   "thr": 0.2935
+  },
+  "dataset": "neus",
+  "round": 0,
+  "seed": "_s2"
+ },
+ {
+  "budget": 0.366,
+  "thr_naive": 0.40428072214126587,
+  "thr_rho": 0.22275583078451386,
+  "thr_cnt": 0.22682026028633118,
+  "naive": {
+   "f1": 0.7077,
+   "recall": 0.5691,
+   "precision": 0.9354,
+   "fp_per_img": 0.088,
+   "thr": 0.4043
+  },
+  "rho": {
+   "f1": 0.7749,
+   "recall": 0.7439,
+   "precision": 0.8085,
+   "fp_per_img": 0.396,
+   "thr": 0.2228
+  },
+  "count": {
+   "f1": 0.777,
+   "recall": 0.7412,
+   "precision": 0.8164,
+   "fp_per_img": 0.375,
+   "thr": 0.2268
+  },
+  "budget_on_test": {
+   "f1": 0.7722,
+   "recall": 0.7304,
+   "precision": 0.8191,
+   "fp_per_img": 0.363,
+   "thr": 0.2328
+  },
+  "dataset": "neus",
+  "round": 4,
+  "seed": "_s0"
+ },
+ {
+  "budget": 0.366,
+  "thr_naive": 0.3893783986568451,
+  "thr_rho": 0.1916179104514227,
+  "thr_cnt": 0.2135874181985855,
+  "naive": {
+   "f1": 0.7192,
+   "recall": 0.5813,
+   "precision": 0.9429,
+   "fp_per_img": 0.079,
+   "thr": 0.3894
+  },
+  "rho": {
+   "f1": 0.7841,
+   "recall": 0.7995,
+   "precision": 0.7692,
+   "fp_per_img": 0.54,
+   "thr": 0.1916
+  },
+  "count": {
+   "f1": 0.7824,
+   "recall": 0.7724,
+   "precision": 0.7928,
+   "fp_per_img": 0.454,
+   "thr": 0.2136
+  },
+  "budget_on_test": {
+   "f1": 0.7801,
+   "recall": 0.7425,
+   "precision": 0.8216,
+   "fp_per_img": 0.363,
+   "thr": 0.241
+  },
+  "dataset": "neus",
+  "round": 4,
+  "seed": "_s1"
+ },
+ {
+  "budget": 0.366,
+  "thr_naive": 0.40603315830230713,
+  "thr_rho": 0.25855518598860383,
+  "thr_cnt": 0.24432629346847534,
+  "naive": {
+   "f1": 0.708,
+   "recall": 0.565,
+   "precision": 0.9477,
+   "fp_per_img": 0.07,
+   "thr": 0.406
+  },
+  "rho": {
+   "f1": 0.7716,
+   "recall": 0.7276,
+   "precision": 0.8211,
+   "fp_per_img": 0.357,
+   "thr": 0.2586
+  },
+  "count": {
+   "f1": 0.7784,
+   "recall": 0.752,
+   "precision": 0.8067,
+   "fp_per_img": 0.405,
+   "thr": 0.2443
+  },
+  "budget_on_test": {
+   "f1": 0.7748,
+   "recall": 0.7344,
+   "precision": 0.82,
+   "fp_per_img": 0.363,
+   "thr": 0.2558
+  },
+  "dataset": "neus",
+  "round": 4,
+  "seed": "_s2"
+ }
+]

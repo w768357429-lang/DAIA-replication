@@ -1,0 +1,201 @@
+{
+  "pooled": [
+    {
+      "dataset": "dp",
+      "round": 0,
+      "n": 18,
+      "phi_mean": 0.419,
+      "chosen": {
+        "lag": 9,
+        "backlog_only": 9,
+        "naive": 0
+      },
+      "f1_naive": 0.4817,
+      "f1_lag": 0.8294,
+      "f1_backlog_only": 0.8156,
+      "f1_complete_history": 0.8634,
+      "f1_selected": 0.8393,
+      "f1_oracle_available": 0.8393,
+      "mean_regret": 0.0,
+      "max_regret": 0.0003,
+      "selected_exact_best": 17,
+      "selected_within_005": 18,
+      "selected_over_budget": 17,
+      "mean_fp_selected": 1.872
+    },
+    {
+      "dataset": "dp",
+      "round": 4,
+      "n": 18,
+      "phi_mean": 0.831,
+      "chosen": {
+        "lag": 7,
+        "backlog_only": 0,
+        "naive": 11
+      },
+      "f1_naive": 0.8905,
+      "f1_lag": 0.891,
+      "f1_backlog_only": 0.866,
+      "f1_complete_history": 0.8758,
+      "f1_selected": 0.8966,
+      "f1_oracle_available": 0.9001,
+      "mean_regret": 0.0035,
+      "max_regret": 0.0326,
+      "selected_exact_best": 14,
+      "selected_within_005": 14,
+      "selected_over_budget": 0,
+      "mean_fp_selected": 0.374
+    },
+    {
+      "dataset": "neus",
+      "round": 0,
+      "n": 18,
+      "phi_mean": 0.397,
+      "chosen": {
+        "lag": 0,
+        "backlog_only": 18,
+        "naive": 0
+      },
+      "f1_naive": 0.4173,
+      "f1_lag": 0.7141,
+      "f1_backlog_only": 0.765,
+      "f1_complete_history": 0.7613,
+      "f1_selected": 0.765,
+      "f1_oracle_available": 0.765,
+      "mean_regret": 0.0,
+      "max_regret": 0.0001,
+      "selected_exact_best": 17,
+      "selected_within_005": 18,
+      "selected_over_budget": 18,
+      "mean_fp_selected": 0.451
+    },
+    {
+      "dataset": "neus",
+      "round": 4,
+      "n": 18,
+      "phi_mean": 0.833,
+      "chosen": {
+        "lag": 4,
+        "backlog_only": 12,
+        "naive": 2
+      },
+      "f1_naive": 0.7151,
+      "f1_lag": 0.7792,
+      "f1_backlog_only": 0.7803,
+      "f1_complete_history": 0.7794,
+      "f1_selected": 0.775,
+      "f1_oracle_available": 0.7832,
+      "mean_regret": 0.0081,
+      "max_regret": 0.0688,
+      "selected_exact_best": 8,
+      "selected_within_005": 14,
+      "selected_over_budget": 14,
+      "mean_fp_selected": 0.414
+    }
+  ],
+  "by_mode": [
+    {
+      "dataset": "dp",
+      "mode": "longtail",
+      "round": 0,
+      "n": 9,
+      "chosen": {
+        "backlog_only": 5,
+        "lag": 4
+      },
+      "f1_selected": 0.8346,
+      "f1_oracle_available": 0.8346,
+      "mean_regret": 0.0
+    },
+    {
+      "dataset": "dp",
+      "mode": "longtail",
+      "round": 4,
+      "n": 9,
+      "chosen": {
+        "naive": 6,
+        "lag": 3
+      },
+      "f1_selected": 0.9037,
+      "f1_oracle_available": 0.9037,
+      "mean_regret": 0.0
+    },
+    {
+      "dataset": "dp",
+      "mode": "uniform",
+      "round": 0,
+      "n": 9,
+      "chosen": {
+        "backlog_only": 4,
+        "lag": 5
+      },
+      "f1_selected": 0.844,
+      "f1_oracle_available": 0.844,
+      "mean_regret": 0.0
+    },
+    {
+      "dataset": "dp",
+      "mode": "uniform",
+      "round": 4,
+      "n": 9,
+      "chosen": {
+        "lag": 4,
+        "naive": 5
+      },
+      "f1_selected": 0.8894,
+      "f1_oracle_available": 0.8965,
+      "mean_regret": 0.0071
+    },
+    {
+      "dataset": "neus",
+      "mode": "longtail",
+      "round": 0,
+      "n": 9,
+      "chosen": {
+        "backlog_only": 9
+      },
+      "f1_selected": 0.7662,
+      "f1_oracle_available": 0.7662,
+      "mean_regret": 0.0
+    },
+    {
+      "dataset": "neus",
+      "mode": "longtail",
+      "round": 4,
+      "n": 9,
+      "chosen": {
+        "backlog_only": 5,
+        "naive": 2,
+        "lag": 2
+      },
+      "f1_selected": 0.773,
+      "f1_oracle_available": 0.7854,
+      "mean_regret": 0.0124
+    },
+    {
+      "dataset": "neus",
+      "mode": "uniform",
+      "round": 0,
+      "n": 9,
+      "chosen": {
+        "backlog_only": 9
+      },
+      "f1_selected": 0.7638,
+      "f1_oracle_available": 0.7638,
+      "mean_regret": 0.0
+    },
+    {
+      "dataset": "neus",
+      "mode": "uniform",
+      "round": 4,
+      "n": 9,
+      "chosen": {
+        "backlog_only": 7,
+        "lag": 2
+      },
+      "f1_selected": 0.777,
+      "f1_oracle_available": 0.7809,
+      "mean_regret": 0.0039
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw datasets and generated image/label trees
+data/raw/
+data/yolo/images/
+data/yolo/labels/
+data/neu/images/
+data/neu/labels/
+data/neu_s/images/
+data/neu_s/labels/
+
+# Model weights, training runs, and logs
+*.pt
+runs/ds/
+runs/neu_ds/
+runs/neu_s_ds/
+runs/neu_preds/
+runs/train/
+runs/neu_train/
+runs/neu_s_train/
+runs/tv/
+runs/tv_neu/
+runs/tv_neus/
+*.log
+runs/log_*.txt
+!runs/*.json
+!runs/*.md

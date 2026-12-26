@@ -1,0 +1,123 @@
+{
+  "source": "runs/paired_stats.json:near_completion.mde_cells[].p_two_sided_t",
+  "alpha": 0.05,
+  "n_cells": 12,
+  "cells": [
+    "dp|yolov8n|longtail",
+    "dp|yolov8n|uniform",
+    "dp|yolov8s|longtail",
+    "dp|yolov8s|uniform",
+    "dp|frcnn|longtail",
+    "dp|frcnn|uniform",
+    "neus|yolov8n|longtail",
+    "neus|yolov8n|uniform",
+    "neus|yolov8s|longtail",
+    "neus|yolov8s|uniform",
+    "neus|frcnn|longtail",
+    "neus|frcnn|uniform"
+  ],
+  "unadjusted_p": [
+    0.1692,
+    0.1002,
+    0.5608,
+    0.2159,
+    0.0042,
+    0.012,
+    0.0003,
+    0.0156,
+    0.0055,
+    0.0133,
+    0.0123,
+    0.0039
+  ],
+  "family_eight": {
+    "definition": "cells with unadjusted two-sided p < 0.05",
+    "cells": [
+      "dp|frcnn|longtail",
+      "dp|frcnn|uniform",
+      "neus|yolov8n|longtail",
+      "neus|yolov8n|uniform",
+      "neus|yolov8s|longtail",
+      "neus|yolov8s|uniform",
+      "neus|frcnn|longtail",
+      "neus|frcnn|uniform"
+    ],
+    "p": [
+      0.0042,
+      0.012,
+      0.0003,
+      0.0156,
+      0.0055,
+      0.0133,
+      0.0123,
+      0.0039
+    ],
+    "holm": {
+      "adjusted_p": [
+        0.0273,
+        0.048,
+        0.0024,
+        0.048,
+        0.0275,
+        0.048,
+        0.048,
+        0.0273
+      ],
+      "retained": 8,
+      "max_adjusted_p": 0.048
+    }
+  },
+  "family_twelve": {
+    "definition": "all twelve near-completion settings as one family",
+    "p": [
+      0.1692,
+      0.1002,
+      0.5608,
+      0.2159,
+      0.0042,
+      0.012,
+      0.0003,
+      0.0156,
+      0.0055,
+      0.0133,
+      0.0123,
+      0.0039
+    ],
+    "holm": {
+      "adjusted_p": [
+        0.5076,
+        0.4008,
+        0.5608,
+        0.5076,
+        0.0429,
+        0.096,
+        0.0036,
+        0.096,
+        0.0495,
+        0.096,
+        0.096,
+        0.0429
+      ],
+      "retained": 4,
+      "max_adjusted_p": 0.5608
+    },
+    "benjamini_hochberg": {
+      "adjusted_p": [
+        0.20304,
+        0.1336,
+        0.5608,
+        0.235527,
+        0.0165,
+        0.0228,
+        0.0036,
+        0.0234,
+        0.0165,
+        0.0228,
+        0.0228,
+        0.0165
+      ],
+      "retained": 8,
+      "max_adjusted_p": 0.5608
+    }
+  }
+}

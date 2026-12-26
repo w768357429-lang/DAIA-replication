@@ -1,0 +1,107 @@
+{
+  "description": "Audit@25 versus the Table 1 lag threshold on the identical 425/303 remaining images, paired by draw, training seed, delay distribution and detector; five draws x three seeds x two delay distributions per cell (n=30).",
+  "budget": {
+    "k": 0.16,
+    "dp": 1.0048,
+    "neu": 0.365714
+  },
+  "max_abs_lag_full_minus_table1": 4.9e-05,
+  "cells": [
+    {
+      "dataset": "DP",
+      "detector": "v8n",
+      "n": 30,
+      "audit_mean": 0.8878,
+      "audit_sd": 0.0172,
+      "lag_same_mean": 0.8528,
+      "mean_diff": 0.035,
+      "diff_sd": 0.0224,
+      "audit_wins": 29,
+      "audit_ties": 0,
+      "by_mode_diff": {
+        "longtail": 0.0458,
+        "uniform": 0.0242
+      }
+    },
+    {
+      "dataset": "DP",
+      "detector": "v8s",
+      "n": 30,
+      "audit_mean": 0.907,
+      "audit_sd": 0.0265,
+      "lag_same_mean": 0.8703,
+      "mean_diff": 0.0367,
+      "diff_sd": 0.0308,
+      "audit_wins": 27,
+      "audit_ties": 0,
+      "by_mode_diff": {
+        "longtail": 0.0376,
+        "uniform": 0.0358
+      }
+    },
+    {
+      "dataset": "DP",
+      "detector": "frcnn",
+      "n": 30,
+      "audit_mean": 0.8305,
+      "audit_sd": 0.0051,
+      "lag_same_mean": 0.7796,
+      "mean_diff": 0.0509,
+      "diff_sd": 0.0051,
+      "audit_wins": 30,
+      "audit_ties": 0,
+      "by_mode_diff": {
+        "longtail": 0.0509,
+        "uniform": 0.0509
+      }
+    },
+    {
+      "dataset": "NEU",
+      "detector": "v8n",
+      "n": 30,
+      "audit_mean": 0.7323,
+      "audit_sd": 0.0097,
+      "lag_same_mean": 0.727,
+      "mean_diff": 0.0053,
+      "diff_sd": 0.0166,
+      "audit_wins": 22,
+      "audit_ties": 0,
+      "by_mode_diff": {
+        "longtail": 0.0056,
+        "uniform": 0.005
+      }
+    },
+    {
+      "dataset": "NEU",
+      "detector": "v8s",
+      "n": 30,
+      "audit_mean": 0.7435,
+      "audit_sd": 0.0118,
+      "lag_same_mean": 0.7312,
+      "mean_diff": 0.0123,
+      "diff_sd": 0.0135,
+      "audit_wins": 24,
+      "audit_ties": 0,
+      "by_mode_diff": {
+        "longtail": 0.01,
+        "uniform": 0.0146
+      }
+    },
+    {
+      "dataset": "NEU",
+      "detector": "frcnn",
+      "n": 30,
+      "audit_mean": 0.7962,
+      "audit_sd": 0.0089,
+      "lag_same_mean": 0.682,
+      "mean_diff": 0.1142,
+      "diff_sd": 0.0048,
+      "audit_wins": 30,
+      "audit_ties": 0,
+      "by_mode_diff": {
+        "longtail": 0.1142,
+        "uniform": 0.1142
+      }
+    }
+  ]
+}

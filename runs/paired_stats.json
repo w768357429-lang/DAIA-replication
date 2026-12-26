@@ -1,0 +1,581 @@
+{
+ "cold_start": {
+  "n_settings": 12,
+  "mean_gain": 0.34093,
+  "sd_across_settings": 0.060727,
+  "min_gain": 0.265,
+  "max_gain": 0.435633,
+  "bootstrap_ci95_over_settings": [
+   0.309347,
+   0.374862
+  ],
+  "n_positive_settings": 12,
+  "sign_test_two_sided_p": 0.00048828,
+  "sign_flip_permutation_two_sided_p": 0.00048828,
+  "seed_level_sign_flip_mc_p": 1e-05,
+  "settings": [
+   {
+    "setting": "dp|yolov8n|longtail",
+    "dataset": "dp",
+    "model": "yolov8n",
+    "mode": "longtail",
+    "phi": 0.419,
+    "naive_mean": 0.4378333333333333,
+    "lag_mean": 0.8421666666666666,
+    "oracle_mean": 0.8676333333333334,
+    "gains": [
+     0.4264,
+     0.4016,
+     0.385
+    ],
+    "gain_mean": 0.404333,
+    "gain_sd": 0.020835,
+    "eta_mean": 0.9406
+   },
+   {
+    "setting": "dp|yolov8n|uniform",
+    "dataset": "dp",
+    "model": "yolov8n",
+    "mode": "uniform",
+    "phi": 0.419,
+    "naive_mean": 0.4281,
+    "lag_mean": 0.8637333333333332,
+    "oracle_mean": 0.8697666666666666,
+    "gains": [
+     0.4534,
+     0.4016,
+     0.4519
+    ],
+    "gain_mean": 0.435633,
+    "gain_sd": 0.029483,
+    "eta_mean": 0.986282
+   },
+   {
+    "setting": "dp|yolov8s|longtail",
+    "dataset": "dp",
+    "model": "yolov8s",
+    "mode": "longtail",
+    "phi": 0.419,
+    "naive_mean": 0.45363333333333333,
+    "lag_mean": 0.8691,
+    "oracle_mean": 0.8948,
+    "gains": [
+     0.3946,
+     0.3869,
+     0.4649
+    ],
+    "gain_mean": 0.415467,
+    "gain_sd": 0.042983,
+    "eta_mean": 0.940229
+   },
+   {
+    "setting": "dp|yolov8s|uniform",
+    "dataset": "dp",
+    "model": "yolov8s",
+    "mode": "uniform",
+    "phi": 0.419,
+    "naive_mean": 0.4539333333333333,
+    "lag_mean": 0.8707333333333334,
+    "oracle_mean": 0.8949666666666666,
+    "gains": [
+     0.3946,
+     0.3869,
+     0.4689
+    ],
+    "gain_mean": 0.4168,
+    "gain_sd": 0.045284,
+    "eta_mean": 0.943321
+   },
+   {
+    "setting": "dp|frcnn|longtail",
+    "dataset": "dp",
+    "model": "frcnn",
+    "mode": "longtail",
+    "phi": 0.419,
+    "naive_mean": 0.4761333333333333,
+    "lag_mean": 0.7794666666666666,
+    "oracle_mean": 0.8251666666666666,
+    "gains": [
+     0.2999,
+     0.2996,
+     0.3105
+    ],
+    "gain_mean": 0.303333,
+    "gain_sd": 0.006208,
+    "eta_mean": 0.869052
+   },
+   {
+    "setting": "dp|frcnn|uniform",
+    "dataset": "dp",
+    "model": "frcnn",
+    "mode": "uniform",
+    "phi": 0.419,
+    "naive_mean": 0.4761333333333333,
+    "lag_mean": 0.7794666666666666,
+    "oracle_mean": 0.8251666666666666,
+    "gains": [
+     0.2999,
+     0.2996,
+     0.3105
+    ],
+    "gain_mean": 0.303333,
+    "gain_sd": 0.006208,
+    "eta_mean": 0.869052
+   },
+   {
+    "setting": "neus|yolov8n|longtail",
+    "dataset": "neus",
+    "model": "yolov8n",
+    "mode": "longtail",
+    "phi": 0.397,
+    "naive_mean": 0.4060333333333333,
+    "lag_mean": 0.7269333333333333,
+    "oracle_mean": 0.7374,
+    "gains": [
+     0.368,
+     0.2791,
+     0.3156
+    ],
+    "gain_mean": 0.3209,
+    "gain_sd": 0.044686,
+    "eta_mean": 0.966866
+   },
+   {
+    "setting": "neus|yolov8n|uniform",
+    "dataset": "neus",
+    "model": "yolov8n",
+    "mode": "uniform",
+    "phi": 0.397,
+    "naive_mean": 0.4066,
+    "lag_mean": 0.7272,
+    "oracle_mean": 0.7374,
+    "gains": [
+     0.368,
+     0.2791,
+     0.3147
+    ],
+    "gain_mean": 0.3206,
+    "gain_sd": 0.044743,
+    "eta_mean": 0.967588
+   },
+   {
+    "setting": "neus|yolov8s|longtail",
+    "dataset": "neus",
+    "model": "yolov8s",
+    "mode": "longtail",
+    "phi": 0.397,
+    "naive_mean": 0.40619999999999995,
+    "lag_mean": 0.7377333333333334,
+    "oracle_mean": 0.7474333333333334,
+    "gains": [
+     0.3403,
+     0.2811,
+     0.3732
+    ],
+    "gain_mean": 0.331533,
+    "gain_sd": 0.046672,
+    "eta_mean": 0.970527
+   },
+   {
+    "setting": "neus|yolov8s|uniform",
+    "dataset": "neus",
+    "model": "yolov8s",
+    "mode": "uniform",
+    "phi": 0.397,
+    "naive_mean": 0.4153,
+    "lag_mean": 0.7245333333333335,
+    "oracle_mean": 0.7486,
+    "gains": [
+     0.3403,
+     0.2976,
+     0.2898
+    ],
+    "gain_mean": 0.309233,
+    "gain_sd": 0.027186,
+    "eta_mean": 0.926923
+   },
+   {
+    "setting": "neus|frcnn|longtail",
+    "dataset": "neus",
+    "model": "frcnn",
+    "mode": "longtail",
+    "phi": 0.397,
+    "naive_mean": 0.41703333333333337,
+    "lag_mean": 0.6820333333333334,
+    "oracle_mean": 0.7984,
+    "gains": [
+     0.2593,
+     0.2465,
+     0.2892
+    ],
+    "gain_mean": 0.265,
+    "gain_sd": 0.021913,
+    "eta_mean": 0.694316
+   },
+   {
+    "setting": "neus|frcnn|uniform",
+    "dataset": "neus",
+    "model": "frcnn",
+    "mode": "uniform",
+    "phi": 0.397,
+    "naive_mean": 0.41703333333333337,
+    "lag_mean": 0.6820333333333334,
+    "oracle_mean": 0.7984,
+    "gains": [
+     0.2593,
+     0.2465,
+     0.2892
+    ],
+    "gain_mean": 0.265,
+    "gain_sd": 0.021913,
+    "eta_mean": 0.694316
+   }
+  ],
+  "mean_eta": 0.897423,
+  "eta_min": 0.694316,
+  "eta_max": 0.986282,
+  "eta_bootstrap_ci95_over_settings": [
+   0.838013,
+   0.946548
+  ],
+  "gain_ci_by_setting_oracle": null
+ },
+ "near_completion": {
+  "n_settings": 12,
+  "mean_gain": 0.050633,
+  "sd_across_settings": 0.024839,
+  "min_gain": -0.002333,
+  "max_gain": 0.0778,
+  "bootstrap_ci95_over_settings": [
+   0.036572,
+   0.063211
+  ],
+  "n_positive_settings": 11,
+  "sign_test_two_sided_p": 0.00634766,
+  "sign_flip_permutation_two_sided_p": 0.00097656,
+  "seed_level_sign_flip_mc_p": 1e-05,
+  "settings": [
+   {
+    "setting": "dp|yolov8n|longtail",
+    "dataset": "dp",
+    "model": "yolov8n",
+    "mode": "longtail",
+    "phi": 0.826,
+    "naive_mean": 0.8907999999999999,
+    "lag_mean": 0.9234333333333334,
+    "oracle_mean": 0.8854666666666667,
+    "gains": [
+     0.0417,
+     0.0537,
+     0.0025
+    ],
+    "gain_mean": 0.032633,
+    "gain_sd": 0.026777,
+    "eta_mean": null
+   },
+   {
+    "setting": "dp|yolov8n|uniform",
+    "dataset": "dp",
+    "model": "yolov8n",
+    "mode": "uniform",
+    "phi": 0.836,
+    "naive_mean": 0.8672,
+    "lag_mean": 0.8935666666666666,
+    "oracle_mean": 0.8802666666666666,
+    "gains": [
+     0.0423,
+     0.0258,
+     0.011
+    ],
+    "gain_mean": 0.026367,
+    "gain_sd": 0.015658,
+    "eta_mean": null
+   },
+   {
+    "setting": "dp|yolov8s|longtail",
+    "dataset": "dp",
+    "model": "yolov8s",
+    "mode": "longtail",
+    "phi": 0.826,
+    "naive_mean": 0.9175333333333334,
+    "lag_mean": 0.9152,
+    "oracle_mean": 0.8971,
+    "gains": [
+     -0.0061,
+     -0.0053,
+     0.0044
+    ],
+    "gain_mean": -0.002333,
+    "gain_sd": 0.005845,
+    "eta_mean": null
+   },
+   {
+    "setting": "dp|yolov8s|uniform",
+    "dataset": "dp",
+    "model": "yolov8s",
+    "mode": "uniform",
+    "phi": 0.836,
+    "naive_mean": 0.8825333333333333,
+    "lag_mean": 0.9194999999999999,
+    "oracle_mean": 0.9005666666666666,
+    "gains": [
+     0.0713,
+     -0.0002,
+     0.0398
+    ],
+    "gain_mean": 0.036967,
+    "gain_sd": 0.035834,
+    "eta_mean": null
+   },
+   {
+    "setting": "dp|frcnn|longtail",
+    "dataset": "dp",
+    "model": "frcnn",
+    "mode": "longtail",
+    "phi": 0.826,
+    "naive_mean": 0.8063000000000001,
+    "lag_mean": 0.8388333333333332,
+    "oracle_mean": 0.8385000000000001,
+    "gains": [
+     0.0299,
+     0.031,
+     0.0367
+    ],
+    "gain_mean": 0.032533,
+    "gain_sd": 0.00365,
+    "eta_mean": null
+   },
+   {
+    "setting": "dp|frcnn|uniform",
+    "dataset": "dp",
+    "model": "frcnn",
+    "mode": "uniform",
+    "phi": 0.836,
+    "naive_mean": 0.7886000000000001,
+    "lag_mean": 0.8469000000000001,
+    "oracle_mean": 0.8456000000000001,
+    "gains": [
+     0.0628,
+     0.0456,
+     0.0665
+    ],
+    "gain_mean": 0.0583,
+    "gain_sd": 0.011153,
+    "eta_mean": null
+   },
+   {
+    "setting": "neus|yolov8n|longtail",
+    "dataset": "neus",
+    "model": "yolov8n",
+    "mode": "longtail",
+    "phi": 0.833,
+    "naive_mean": 0.7116333333333333,
+    "lag_mean": 0.7768666666666667,
+    "oracle_mean": 0.7727,
+    "gains": [
+     0.0672,
+     0.0649,
+     0.0636
+    ],
+    "gain_mean": 0.065233,
+    "gain_sd": 0.001823,
+    "eta_mean": null
+   },
+   {
+    "setting": "neus|yolov8n|uniform",
+    "dataset": "neus",
+    "model": "yolov8n",
+    "mode": "uniform",
+    "phi": 0.833,
+    "naive_mean": 0.7003,
+    "lag_mean": 0.7738666666666667,
+    "oracle_mean": 0.7686000000000001,
+    "gains": [
+     0.0908,
+     0.071,
+     0.0589
+    ],
+    "gain_mean": 0.073567,
+    "gain_sd": 0.016104,
+    "eta_mean": null
+   },
+   {
+    "setting": "neus|yolov8s|longtail",
+    "dataset": "neus",
+    "model": "yolov8s",
+    "mode": "longtail",
+    "phi": 0.833,
+    "naive_mean": 0.7082666666666667,
+    "lag_mean": 0.7731666666666666,
+    "oracle_mean": 0.7715666666666667,
+    "gains": [
+     0.0648,
+     0.0733,
+     0.0566
+    ],
+    "gain_mean": 0.0649,
+    "gain_sd": 0.00835,
+    "eta_mean": null
+   },
+   {
+    "setting": "neus|yolov8s|uniform",
+    "dataset": "neus",
+    "model": "yolov8s",
+    "mode": "uniform",
+    "phi": 0.833,
+    "naive_mean": 0.6998333333333333,
+    "lag_mean": 0.7704333333333334,
+    "oracle_mean": 0.7715,
+    "gains": [
+     0.0858,
+     0.0575,
+     0.0685
+    ],
+    "gain_mean": 0.0706,
+    "gain_sd": 0.014266,
+    "eta_mean": null
+   },
+   {
+    "setting": "neus|frcnn|longtail",
+    "dataset": "neus",
+    "model": "frcnn",
+    "mode": "longtail",
+    "phi": 0.833,
+    "naive_mean": 0.7231000000000001,
+    "lag_mean": 0.7941333333333332,
+    "oracle_mean": 0.8028000000000001,
+    "gains": [
+     0.057,
+     0.0845,
+     0.0716
+    ],
+    "gain_mean": 0.071033,
+    "gain_sd": 0.013759,
+    "eta_mean": null
+   },
+   {
+    "setting": "neus|frcnn|uniform",
+    "dataset": "neus",
+    "model": "frcnn",
+    "mode": "uniform",
+    "phi": 0.833,
+    "naive_mean": 0.7177666666666666,
+    "lag_mean": 0.7955666666666666,
+    "oracle_mean": 0.7991333333333334,
+    "gains": [
+     0.0692,
+     0.0782,
+     0.086
+    ],
+    "gain_mean": 0.0778,
+    "gain_sd": 0.008407,
+    "eta_mean": null
+   }
+  ],
+  "mde_cells": [
+   {
+    "setting": "dp|yolov8n|longtail",
+    "gain_mean": 0.032633,
+    "gain_sd": 0.026777,
+    "mde_80": 0.087401,
+    "posthoc_power_at_observed": 0.2355,
+    "p_two_sided_t": 0.1692
+   },
+   {
+    "setting": "dp|yolov8n|uniform",
+    "gain_mean": 0.026367,
+    "gain_sd": 0.015658,
+    "mde_80": 0.051108,
+    "posthoc_power_at_observed": 0.3725,
+    "p_two_sided_t": 0.1002
+   },
+   {
+    "setting": "dp|yolov8s|longtail",
+    "gain_mean": -0.002333,
+    "gain_sd": 0.005845,
+    "mde_80": 0.019078,
+    "posthoc_power_at_observed": 0.0719,
+    "p_two_sided_t": 0.5608
+   },
+   {
+    "setting": "dp|yolov8s|uniform",
+    "gain_mean": 0.036967,
+    "gain_sd": 0.035834,
+    "mde_80": 0.116964,
+    "posthoc_power_at_observed": 0.1869,
+    "p_two_sided_t": 0.2159
+   },
+   {
+    "setting": "dp|frcnn|longtail",
+    "gain_mean": 0.032533,
+    "gain_sd": 0.00365,
+    "mde_80": 0.011914,
+    "posthoc_power_at_observed": 1.0,
+    "p_two_sided_t": 0.0042
+   },
+   {
+    "setting": "dp|frcnn|uniform",
+    "gain_mean": 0.0583,
+    "gain_sd": 0.011153,
+    "mde_80": 0.036404,
+    "posthoc_power_at_observed": 0.9825,
+    "p_two_sided_t": 0.012
+   },
+   {
+    "setting": "neus|yolov8n|longtail",
+    "gain_mean": 0.065233,
+    "gain_sd": 0.001823,
+    "mde_80": 0.00595,
+    "posthoc_power_at_observed": 1.0,
+    "p_two_sided_t": 0.0003
+   },
+   {
+    "setting": "neus|yolov8n|uniform",
+    "gain_mean": 0.073567,
+    "gain_sd": 0.016104,
+    "mde_80": 0.052564,
+    "posthoc_power_at_observed": 0.9551,
+    "p_two_sided_t": 0.0156
+   },
+   {
+    "setting": "neus|yolov8s|longtail",
+    "gain_mean": 0.0649,
+    "gain_sd": 0.00835,
+    "mde_80": 0.027255,
+    "posthoc_power_at_observed": 0.9999,
+    "p_two_sided_t": 0.0055
+   },
+   {
+    "setting": "neus|yolov8s|uniform",
+    "gain_mean": 0.0706,
+    "gain_sd": 0.014266,
+    "mde_80": 0.046565,
+    "posthoc_power_at_observed": 0.9736,
+    "p_two_sided_t": 0.0133
+   },
+   {
+    "setting": "neus|frcnn|longtail",
+    "gain_mean": 0.071033,
+    "gain_sd": 0.013759,
+    "mde_80": 0.04491,
+    "posthoc_power_at_observed": 0.9807,
+    "p_two_sided_t": 0.0123
+   },
+   {
+    "setting": "neus|frcnn|uniform",
+    "gain_mean": 0.0778,
+    "gain_sd": 0.008407,
+    "mde_80": 0.027441,
+    "posthoc_power_at_observed": 1.0,
+    "p_two_sided_t": 0.0039
+   }
+  ],
+  "mde_range": [
+   0.00595,
+   0.116964
+  ],
+  "sign_test_min_positive_settings_for_p05": 10,
+  "sign_test_power_if_p_positive_0.8": 0.5583,
+  "sign_test_power_if_p_positive_0.9": 0.8891
+ }
+}

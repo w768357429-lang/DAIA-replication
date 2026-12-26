@@ -1,0 +1,224 @@
+[
+ {
+  "budget": 1.005,
+  "thr_naive": 0.881780207157135,
+  "thr_rho": 0.15250381755505507,
+  "thr_cnt": 0.20078231394290924,
+  "naive": {
+   "f1": 0.4024,
+   "recall": 0.2573,
+   "precision": 0.9227,
+   "fp_per_img": 0.136,
+   "thr": 0.8818
+  },
+  "rho": {
+   "f1": 0.8288,
+   "recall": 0.9512,
+   "precision": 0.7342,
+   "fp_per_img": 2.164,
+   "thr": 0.1525
+  },
+  "count": {
+   "f1": 0.8459,
+   "recall": 0.9449,
+   "precision": 0.7657,
+   "fp_per_img": 1.818,
+   "thr": 0.2008
+  },
+  "budget_on_test": {
+   "f1": 0.8848,
+   "recall": 0.9201,
+   "precision": 0.852,
+   "fp_per_img": 1.004,
+   "thr": 0.3704
+  },
+  "dataset": "dp",
+  "round": 0,
+  "seed": "_s0"
+ },
+ {
+  "budget": 1.005,
+  "thr_naive": 0.8923446536064148,
+  "thr_rho": 0.18724514851103083,
+  "thr_cnt": 0.22753594815731049,
+  "naive": {
+   "f1": 0.4555,
+   "recall": 0.2952,
+   "precision": 0.9976,
+   "fp_per_img": 0.004,
+   "thr": 0.8923
+  },
+  "rho": {
+   "f1": 0.8571,
+   "recall": 0.9502,
+   "precision": 0.7807,
+   "fp_per_img": 1.678,
+   "thr": 0.1872
+  },
+  "count": {
+   "f1": 0.8696,
+   "recall": 0.9456,
+   "precision": 0.805,
+   "fp_per_img": 1.44,
+   "thr": 0.2275
+  },
+  "budget_on_test": {
+   "f1": 0.8899,
+   "recall": 0.9297,
+   "precision": 0.8533,
+   "fp_per_img": 1.004,
+   "thr": 0.3419
+  },
+  "dataset": "dp",
+  "round": 0,
+  "seed": "_s1"
+ },
+ {
+  "budget": 1.005,
+  "thr_naive": 0.8694772720336914,
+  "thr_rho": 0.12505608388543474,
+  "thr_cnt": 0.17608170211315155,
+  "naive": {
+   "f1": 0.4556,
+   "recall": 0.2955,
+   "precision": 0.9941,
+   "fp_per_img": 0.011,
+   "thr": 0.8695
+  },
+  "rho": {
+   "f1": 0.8406,
+   "recall": 0.965,
+   "precision": 0.7447,
+   "fp_per_img": 2.08,
+   "thr": 0.1251
+  },
+  "count": {
+   "f1": 0.8646,
+   "recall": 0.9579,
+   "precision": 0.7878,
+   "fp_per_img": 1.622,
+   "thr": 0.1761
+  },
+  "budget_on_test": {
+   "f1": 0.8953,
+   "recall": 0.9399,
+   "precision": 0.8547,
+   "fp_per_img": 1.004,
+   "thr": 0.3101
+  },
+  "dataset": "dp",
+  "round": 0,
+  "seed": "_s2"
+ },
+ {
+  "budget": 1.005,
+  "thr_naive": 0.6311790347099304,
+  "thr_rho": 0.31566054952782396,
+  "thr_cnt": 0.133236363530159,
+  "naive": {
+   "f1": 0.8825,
+   "recall": 0.807,
+   "precision": 0.9736,
+   "fp_per_img": 0.138,
+   "thr": 0.6312
+  },
+  "rho": {
+   "f1": 0.9242,
+   "recall": 0.9562,
+   "precision": 0.8942,
+   "fp_per_img": 0.711,
+   "thr": 0.3157
+  },
+  "count": {
+   "f1": 0.879,
+   "recall": 0.9707,
+   "precision": 0.8032,
+   "fp_per_img": 1.496,
+   "thr": 0.1332
+  },
+  "budget_on_test": {
+   "f1": 0.9071,
+   "recall": 0.9625,
+   "precision": 0.8576,
+   "fp_per_img": 1.004,
+   "thr": 0.2311
+  },
+  "dataset": "dp",
+  "round": 4,
+  "seed": "_s0"
+ },
+ {
+  "budget": 1.005,
+  "thr_naive": 0.6168156862258911,
+  "thr_rho": 0.3139465171943611,
+  "thr_cnt": 0.1275862604379654,
+  "naive": {
+   "f1": 0.8805,
+   "recall": 0.7946,
+   "precision": 0.9873,
+   "fp_per_img": 0.064,
+   "thr": 0.6168
+  },
+  "rho": {
+   "f1": 0.9342,
+   "recall": 0.9586,
+   "precision": 0.911,
+   "fp_per_img": 0.589,
+   "thr": 0.3139
+  },
+  "count": {
+   "f1": 0.8929,
+   "recall": 0.9724,
+   "precision": 0.8254,
+   "fp_per_img": 1.293,
+   "thr": 0.1276
+  },
+  "budget_on_test": {
+   "f1": 0.9107,
+   "recall": 0.9696,
+   "precision": 0.8585,
+   "fp_per_img": 1.004,
+   "thr": 0.1768
+  },
+  "dataset": "dp",
+  "round": 4,
+  "seed": "_s1"
+ },
+ {
+  "budget": 1.005,
+  "thr_naive": 0.5964305996894836,
+  "thr_rho": 0.2037722692236442,
+  "thr_cnt": 0.13090923428535461,
+  "naive": {
+   "f1": 0.9094,
+   "recall": 0.8537,
+   "precision": 0.973,
+   "fp_per_img": 0.149,
+   "thr": 0.5964
+  },
+  "rho": {
+   "f1": 0.9119,
+   "recall": 0.9654,
+   "precision": 0.864,
+   "fp_per_img": 0.956,
+   "thr": 0.2038
+  },
+  "count": {
+   "f1": 0.8903,
+   "recall": 0.9714,
+   "precision": 0.8218,
+   "fp_per_img": 1.324,
+   "thr": 0.1309
+  },
+  "budget_on_test": {
+   "f1": 0.9089,
+   "recall": 0.9661,
+   "precision": 0.8581,
+   "fp_per_img": 1.004,
+   "thr": 0.1899
+  },
+  "dataset": "dp",
+  "round": 4,
+  "seed": "_s2"
+ }
+]

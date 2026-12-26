@@ -1,0 +1,115 @@
+{
+  "description": "Realised deployment false alarms per image from cached runs; budget B is from the held-out test density. Over-budget counts are runs whose realised FP/image exceeds B.",
+  "table": [
+    {
+      "dataset": "DP",
+      "round": 0,
+      "regime": "cold start",
+      "budget": 1.005,
+      "n_baseline": 18,
+      "n_rule": 18,
+      "n_crc": 18,
+      "n_qtc": 12,
+      "fp_backlog_only": 2.326,
+      "over_backlog_only": "18/18",
+      "fp_complete_history": 1.242,
+      "over_complete_history": "16/18",
+      "fp_tier2_selected": 1.789,
+      "over_tier2_selected": "17/18",
+      "fp_df_crc": 0.02,
+      "fp_qtc_partial": 0.027,
+      "fp_qtc_stale": 1.941,
+      "fp_qtc_complete": 2.339
+    },
+    {
+      "dataset": "DP",
+      "round": 4,
+      "regime": "near complete",
+      "budget": 1.005,
+      "n_baseline": 18,
+      "n_rule": 18,
+      "n_crc": 18,
+      "n_qtc": 12,
+      "fp_backlog_only": 1.48,
+      "over_backlog_only": "18/18",
+      "fp_complete_history": 1.278,
+      "over_complete_history": "16/18",
+      "fp_tier2_selected": 0.503,
+      "over_tier2_selected": "0/18",
+      "fp_df_crc": 0.119,
+      "fp_qtc_partial": 0.289,
+      "fp_qtc_stale": 1.576,
+      "fp_qtc_complete": 2.062
+    },
+    {
+      "dataset": "NEU",
+      "round": 0,
+      "regime": "cold start",
+      "budget": 0.366,
+      "n_baseline": 18,
+      "n_rule": 18,
+      "n_crc": 18,
+      "n_qtc": 12,
+      "fp_backlog_only": 0.441,
+      "over_backlog_only": "18/18",
+      "fp_complete_history": 0.314,
+      "over_complete_history": "2/18",
+      "fp_tier2_selected": 0.442,
+      "over_tier2_selected": "18/18",
+      "fp_df_crc": 0.003,
+      "fp_qtc_partial": 0.003,
+      "fp_qtc_stale": 0.407,
+      "fp_qtc_complete": 0.405
+    },
+    {
+      "dataset": "NEU",
+      "round": 4,
+      "regime": "near complete",
+      "budget": 0.366,
+      "n_baseline": 18,
+      "n_rule": 18,
+      "n_crc": 18,
+      "n_qtc": 12,
+      "fp_backlog_only": 0.454,
+      "over_backlog_only": "14/18",
+      "fp_complete_history": 0.336,
+      "over_complete_history": "5/18",
+      "fp_tier2_selected": 0.416,
+      "over_tier2_selected": "13/18",
+      "fp_df_crc": 0.095,
+      "fp_qtc_partial": 0.136,
+      "fp_qtc_stale": 0.42,
+      "fp_qtc_complete": 0.424
+    }
+  ],
+  "df_crc_detail": {
+    "DP_r0": {
+      "n": 18,
+      "f1": 0.454,
+      "fp": 0.02,
+      "precision": 0.989,
+      "recall": 0.295
+    },
+    "DP_r4": {
+      "n": 18,
+      "f1": 0.832,
+      "fp": 0.119,
+      "precision": 0.973,
+      "recall": 0.731
+    },
+    "NEU_r0": {
+      "n": 18,
+      "f1": 0.411,
+      "fp": 0.003,
+      "precision": 0.996,
+      "recall": 0.26
+    },
+    "NEU_r4": {
+      "n": 18,
+      "f1": 0.708,
+      "fp": 0.095,
+      "precision": 0.931,
+      "recall": 0.571
+    }
+  }
+}

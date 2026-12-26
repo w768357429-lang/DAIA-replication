@@ -1,0 +1,56 @@
+{
+  "dp": {
+    "test": {
+      "n_images": 500,
+      "n_gt": 3140,
+      "density": 6.28
+    },
+    "cal": {
+      "n_images": 200,
+      "n_gt": 1376,
+      "density": 6.88
+    },
+    "stream": {
+      "n_images": 800,
+      "n_gt": 5497,
+      "density": 6.8712
+    },
+    "cal_hist": {
+      "n_images": 80,
+      "n_gt": 590,
+      "density": 7.375
+    },
+    "backlog200": {
+      "n_images": 200,
+      "n_gt": 1575,
+      "density": 7.875
+    }
+  },
+  "neus": {
+    "test": {
+      "n_images": 378,
+      "n_gt": 864,
+      "density": 2.2857
+    },
+    "cal": {
+      "n_images": 359,
+      "n_gt": 841,
+      "density": 2.3426
+    },
+    "stream": {
+      "n_images": 1063,
+      "n_gt": 2484,
+      "density": 2.3368
+    },
+    "cal_hist": {
+      "n_images": 144,
+      "n_gt": 343,
+      "density": 2.3819
+    },
+    "backlog200": {
+      "n_images": 200,
+      "n_gt": 486,
+      "density": 2.43
+    }
+  }
+}

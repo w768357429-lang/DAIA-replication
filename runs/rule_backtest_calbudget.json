@@ -1,0 +1,2954 @@
+[
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s0",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 4.4362,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3866,
+    "backtest_ci_lag_naive": [
+      0.3405,
+      0.4347
+    ],
+    "backtest_gain_lag_backlog": -0.0379,
+    "backtest_ci_lag_backlog": [
+      -0.0508,
+      -0.0267
+    ],
+    "backtest_gain_backlog_naive": 0.4246,
+    "backtest_ci_backlog_naive": [
+      0.3831,
+      0.4726
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4416,
+      "lag": 0.7939,
+      "backlog_only": 0.8346,
+      "complete_history": 0.8478,
+      "selected": 0.8346
+    },
+    "best_available": 0.8346,
+    "oracle_all": 0.8478,
+    "regret": 0.0,
+    "chosen_fp_per_img": 2.06,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s1",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.8657,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.394,
+    "backtest_ci_lag_naive": [
+      0.354,
+      0.4357
+    ],
+    "backtest_gain_lag_backlog": 0.0006,
+    "backtest_ci_lag_backlog": [
+      0.0,
+      0.0019
+    ],
+    "backtest_gain_backlog_naive": 0.3934,
+    "backtest_ci_backlog_naive": [
+      0.3512,
+      0.4337
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4796,
+      "lag": 0.8466,
+      "backlog_only": 0.8463,
+      "complete_history": 0.8763,
+      "selected": 0.8463
+    },
+    "best_available": 0.8466,
+    "oracle_all": 0.8763,
+    "regret": 0.0003,
+    "chosen_fp_per_img": 1.896,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s2",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 4.206,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3997,
+    "backtest_ci_lag_naive": [
+      0.348,
+      0.4487
+    ],
+    "backtest_gain_lag_backlog": -0.0201,
+    "backtest_ci_lag_backlog": [
+      -0.0284,
+      -0.0121
+    ],
+    "backtest_gain_backlog_naive": 0.4199,
+    "backtest_ci_backlog_naive": [
+      0.3719,
+      0.466
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4869,
+      "lag": 0.8207,
+      "backlog_only": 0.8434,
+      "complete_history": 0.8754,
+      "selected": 0.8434
+    },
+    "best_available": 0.8434,
+    "oracle_all": 0.8754,
+    "regret": 0.0,
+    "chosen_fp_per_img": 2.033,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s0",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.826,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1715,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0033,
+    "backtest_ci_lag_naive": [
+      -0.0073,
+      0.0146
+    ],
+    "backtest_gain_lag_backlog": 0.0422,
+    "backtest_ci_lag_backlog": [
+      0.0279,
+      0.0582
+    ],
+    "backtest_gain_backlog_naive": -0.0389,
+    "backtest_ci_backlog_naive": [
+      -0.0608,
+      -0.0178
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.9196,
+      "lag": 0.9034,
+      "backlog_only": 0.8606,
+      "complete_history": 0.8806,
+      "selected": 0.9196
+    },
+    "best_available": 0.9196,
+    "oracle_all": 0.9196,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.267,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s1",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.826,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1711,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": -0.0123,
+    "backtest_ci_lag_naive": [
+      -0.0295,
+      0.0021
+    ],
+    "backtest_gain_lag_backlog": 0.0286,
+    "backtest_ci_lag_backlog": [
+      0.0191,
+      0.0387
+    ],
+    "backtest_gain_backlog_naive": -0.0409,
+    "backtest_ci_backlog_naive": [
+      -0.0615,
+      -0.0215
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.934,
+      "lag": 0.9142,
+      "backlog_only": 0.8821,
+      "complete_history": 0.9011,
+      "selected": 0.934
+    },
+    "best_available": 0.934,
+    "oracle_all": 0.934,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.189,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s2",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.826,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1867,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": -0.01,
+    "backtest_ci_lag_naive": [
+      -0.0259,
+      0.0042
+    ],
+    "backtest_gain_lag_backlog": 0.0324,
+    "backtest_ci_lag_backlog": [
+      0.0206,
+      0.0449
+    ],
+    "backtest_gain_backlog_naive": -0.0424,
+    "backtest_ci_backlog_naive": [
+      -0.0642,
+      -0.0199
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.9255,
+      "lag": 0.9054,
+      "backlog_only": 0.8719,
+      "complete_history": 0.8824,
+      "selected": 0.9255
+    },
+    "best_available": 0.9255,
+    "oracle_all": 0.9255,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.22,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s0",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 4.2926,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.4562,
+    "backtest_ci_lag_naive": [
+      0.4144,
+      0.4966
+    ],
+    "backtest_gain_lag_backlog": -0.0102,
+    "backtest_ci_lag_backlog": [
+      -0.0156,
+      -0.0053
+    ],
+    "backtest_gain_backlog_naive": 0.4664,
+    "backtest_ci_backlog_naive": [
+      0.4256,
+      0.5075
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4253,
+      "lag": 0.8289,
+      "backlog_only": 0.8447,
+      "complete_history": 0.8555,
+      "selected": 0.8447
+    },
+    "best_available": 0.8447,
+    "oracle_all": 0.8555,
+    "regret": 0.0,
+    "chosen_fp_per_img": 1.853,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s1",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.6835,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3999,
+    "backtest_ci_lag_naive": [
+      0.361,
+      0.4379
+    ],
+    "backtest_gain_lag_backlog": 0.0165,
+    "backtest_ci_lag_backlog": [
+      0.0074,
+      0.0252
+    ],
+    "backtest_gain_backlog_naive": 0.3835,
+    "backtest_ci_backlog_naive": [
+      0.3424,
+      0.4234
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.4796,
+      "lag": 0.8661,
+      "backlog_only": 0.8514,
+      "complete_history": 0.8763,
+      "selected": 0.8661
+    },
+    "best_available": 0.8661,
+    "oracle_all": 0.8763,
+    "regret": 0.0,
+    "chosen_fp_per_img": 1.516,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s2",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.7097,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.468,
+    "backtest_ci_lag_naive": [
+      0.4247,
+      0.5144
+    ],
+    "backtest_gain_lag_backlog": 0.0276,
+    "backtest_ci_lag_backlog": [
+      0.018,
+      0.0379
+    ],
+    "backtest_gain_backlog_naive": 0.4405,
+    "backtest_ci_backlog_naive": [
+      0.3948,
+      0.4886
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.4534,
+      "lag": 0.8953,
+      "backlog_only": 0.858,
+      "complete_history": 0.8806,
+      "selected": 0.8953
+    },
+    "best_available": 0.8953,
+    "oracle_all": 0.8953,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.984,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s0",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.836,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1758,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0248,
+    "backtest_ci_lag_naive": [
+      0.0122,
+      0.0374
+    ],
+    "backtest_gain_lag_backlog": 0.0516,
+    "backtest_ci_lag_backlog": [
+      0.0379,
+      0.0666
+    ],
+    "backtest_gain_backlog_naive": -0.0268,
+    "backtest_ci_backlog_naive": [
+      -0.0458,
+      -0.006
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.9084,
+      "lag": 0.9197,
+      "backlog_only": 0.8711,
+      "complete_history": 0.8872,
+      "selected": 0.9197
+    },
+    "best_available": 0.9197,
+    "oracle_all": 0.9197,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.796,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s1",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.836,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1812,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0068,
+    "backtest_ci_lag_naive": [
+      -0.0051,
+      0.0185
+    ],
+    "backtest_gain_lag_backlog": 0.0462,
+    "backtest_ci_lag_backlog": [
+      0.0325,
+      0.0601
+    ],
+    "backtest_gain_backlog_naive": -0.0394,
+    "backtest_ci_backlog_naive": [
+      -0.0604,
+      -0.0215
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.9142,
+      "lag": 0.9215,
+      "backlog_only": 0.8678,
+      "complete_history": 0.8917,
+      "selected": 0.9142
+    },
+    "best_available": 0.9215,
+    "oracle_all": 0.9215,
+    "regret": 0.0073,
+    "chosen_fp_per_img": 0.164,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8n",
+    "seed": "_s2",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.836,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1901,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0141,
+    "backtest_ci_lag_naive": [
+      0.0001,
+      0.0274
+    ],
+    "backtest_gain_lag_backlog": 0.0247,
+    "backtest_ci_lag_backlog": [
+      0.0159,
+      0.0343
+    ],
+    "backtest_gain_backlog_naive": -0.0106,
+    "backtest_ci_backlog_naive": [
+      -0.0274,
+      0.0052
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.9016,
+      "lag": 0.9085,
+      "backlog_only": 0.8689,
+      "complete_history": 0.8713,
+      "selected": 0.9085
+    },
+    "best_available": 0.9085,
+    "oracle_all": 0.9085,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.98,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.867,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.343,
+    "backtest_ci_lag_naive": [
+      0.2863,
+      0.3992
+    ],
+    "backtest_gain_lag_backlog": -0.0345,
+    "backtest_ci_lag_backlog": [
+      -0.0429,
+      -0.0255
+    ],
+    "backtest_gain_backlog_naive": 0.3775,
+    "backtest_ci_backlog_naive": [
+      0.3268,
+      0.4349
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.495,
+      "lag": 0.8549,
+      "backlog_only": 0.885,
+      "complete_history": 0.8965,
+      "selected": 0.885
+    },
+    "best_available": 0.885,
+    "oracle_all": 0.8965,
+    "regret": 0.0,
+    "chosen_fp_per_img": 1.351,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s_s1",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 4.0191,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3759,
+    "backtest_ci_lag_naive": [
+      0.3244,
+      0.4228
+    ],
+    "backtest_gain_lag_backlog": -0.017,
+    "backtest_ci_lag_backlog": [
+      -0.0254,
+      -0.0091
+    ],
+    "backtest_gain_backlog_naive": 0.3929,
+    "backtest_ci_backlog_naive": [
+      0.3456,
+      0.4487
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.5075,
+      "lag": 0.8436,
+      "backlog_only": 0.8652,
+      "complete_history": 0.8949,
+      "selected": 0.8652
+    },
+    "best_available": 0.8652,
+    "oracle_all": 0.8949,
+    "regret": 0.0,
+    "chosen_fp_per_img": 1.693,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s_s2",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.8227,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.4505,
+    "backtest_ci_lag_naive": [
+      0.3989,
+      0.5018
+    ],
+    "backtest_gain_lag_backlog": 0.0172,
+    "backtest_ci_lag_backlog": [
+      0.0101,
+      0.0248
+    ],
+    "backtest_gain_backlog_naive": 0.4333,
+    "backtest_ci_backlog_naive": [
+      0.3799,
+      0.4891
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.4486,
+      "lag": 0.8899,
+      "backlog_only": 0.8713,
+      "complete_history": 0.9047,
+      "selected": 0.8899
+    },
+    "best_available": 0.8899,
+    "oracle_all": 0.9047,
+    "regret": 0.0,
+    "chosen_fp_per_img": 1.296,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.826,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1657,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": -0.0304,
+    "backtest_ci_lag_naive": [
+      -0.048,
+      -0.0149
+    ],
+    "backtest_gain_lag_backlog": 0.0309,
+    "backtest_ci_lag_backlog": [
+      0.0224,
+      0.0406
+    ],
+    "backtest_gain_backlog_naive": -0.0613,
+    "backtest_ci_backlog_naive": [
+      -0.0834,
+      -0.0402
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.9488,
+      "lag": 0.9135,
+      "backlog_only": 0.8861,
+      "complete_history": 0.9066,
+      "selected": 0.9488
+    },
+    "best_available": 0.9488,
+    "oracle_all": 0.9488,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.209,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s_s1",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.826,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1586,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": -0.0284,
+    "backtest_ci_lag_naive": [
+      -0.0498,
+      -0.0099
+    ],
+    "backtest_gain_lag_backlog": 0.0144,
+    "backtest_ci_lag_backlog": [
+      0.0071,
+      0.0226
+    ],
+    "backtest_gain_backlog_naive": -0.0428,
+    "backtest_ci_backlog_naive": [
+      -0.0625,
+      -0.0221
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.9494,
+      "lag": 0.918,
+      "backlog_only": 0.9079,
+      "complete_history": 0.9169,
+      "selected": 0.9494
+    },
+    "best_available": 0.9494,
+    "oracle_all": 0.9494,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.151,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s_s2",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.826,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1598,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": -0.0121,
+    "backtest_ci_lag_naive": [
+      -0.0294,
+      0.0031
+    ],
+    "backtest_gain_lag_backlog": 0.0364,
+    "backtest_ci_lag_backlog": [
+      0.025,
+      0.0484
+    ],
+    "backtest_gain_backlog_naive": -0.0484,
+    "backtest_ci_backlog_naive": [
+      -0.0726,
+      -0.0252
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.9332,
+      "lag": 0.9148,
+      "backlog_only": 0.8827,
+      "complete_history": 0.8927,
+      "selected": 0.9332
+    },
+    "best_available": 0.9332,
+    "oracle_all": 0.9332,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.156,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.8263,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3329,
+    "backtest_ci_lag_naive": [
+      0.2764,
+      0.3862
+    ],
+    "backtest_gain_lag_backlog": -0.0167,
+    "backtest_ci_lag_backlog": [
+      -0.023,
+      -0.0102
+    ],
+    "backtest_gain_backlog_naive": 0.3496,
+    "backtest_ci_backlog_naive": [
+      0.2948,
+      0.4046
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.495,
+      "lag": 0.859,
+      "backlog_only": 0.878,
+      "complete_history": 0.8965,
+      "selected": 0.878
+    },
+    "best_available": 0.878,
+    "oracle_all": 0.8965,
+    "regret": 0.0,
+    "chosen_fp_per_img": 1.467,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s_s1",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.9659,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3983,
+    "backtest_ci_lag_naive": [
+      0.3511,
+      0.4476
+    ],
+    "backtest_gain_lag_backlog": -0.0198,
+    "backtest_ci_lag_backlog": [
+      -0.0293,
+      -0.0106
+    ],
+    "backtest_gain_backlog_naive": 0.4181,
+    "backtest_ci_backlog_naive": [
+      0.3712,
+      0.4688
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.5075,
+      "lag": 0.8481,
+      "backlog_only": 0.8776,
+      "complete_history": 0.8949,
+      "selected": 0.8776
+    },
+    "best_available": 0.8776,
+    "oracle_all": 0.8949,
+    "regret": 0.0,
+    "chosen_fp_per_img": 1.48,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s_s2",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.8578,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.4383,
+    "backtest_ci_lag_naive": [
+      0.3946,
+      0.4846
+    ],
+    "backtest_gain_lag_backlog": 0.0,
+    "backtest_ci_lag_backlog": [
+      0.0,
+      0.0
+    ],
+    "backtest_gain_backlog_naive": 0.4383,
+    "backtest_ci_backlog_naive": [
+      0.3945,
+      0.4858
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.452,
+      "lag": 0.8864,
+      "backlog_only": 0.8864,
+      "complete_history": 0.9052,
+      "selected": 0.8864
+    },
+    "best_available": 0.8864,
+    "oracle_all": 0.9052,
+    "regret": 0.0,
+    "chosen_fp_per_img": 1.351,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.836,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1662,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0022,
+    "backtest_ci_lag_naive": [
+      -0.0127,
+      0.0162
+    ],
+    "backtest_gain_lag_backlog": 0.0347,
+    "backtest_ci_lag_backlog": [
+      0.0244,
+      0.0454
+    ],
+    "backtest_gain_backlog_naive": -0.0325,
+    "backtest_ci_backlog_naive": [
+      -0.0552,
+      -0.0114
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.9194,
+      "lag": 0.9321,
+      "backlog_only": 0.898,
+      "complete_history": 0.9064,
+      "selected": 0.9194
+    },
+    "best_available": 0.9321,
+    "oracle_all": 0.9321,
+    "regret": 0.0127,
+    "chosen_fp_per_img": 0.087,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s_s1",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.836,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1787,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": -0.0134,
+    "backtest_ci_lag_naive": [
+      -0.0292,
+      0.0005
+    ],
+    "backtest_gain_lag_backlog": 0.0309,
+    "backtest_ci_lag_backlog": [
+      0.0203,
+      0.0407
+    ],
+    "backtest_gain_backlog_naive": -0.0442,
+    "backtest_ci_backlog_naive": [
+      -0.0643,
+      -0.0251
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.9352,
+      "lag": 0.926,
+      "backlog_only": 0.8985,
+      "complete_history": 0.9166,
+      "selected": 0.9352
+    },
+    "best_available": 0.9352,
+    "oracle_all": 0.9352,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.102,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "yolov8s",
+    "seed": "_y8s_s2",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.836,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.1717,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0198,
+    "backtest_ci_lag_naive": [
+      0.0039,
+      0.0338
+    ],
+    "backtest_gain_lag_backlog": 0.0378,
+    "backtest_ci_lag_backlog": [
+      0.028,
+      0.0468
+    ],
+    "backtest_gain_backlog_naive": -0.0181,
+    "backtest_ci_backlog_naive": [
+      -0.0363,
+      0.0007
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.9192,
+      "lag": 0.934,
+      "backlog_only": 0.8975,
+      "complete_history": 0.9061,
+      "selected": 0.934
+    },
+    "best_available": 0.934,
+    "oracle_all": 0.934,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.678,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.7788,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3736,
+    "backtest_ci_lag_naive": [
+      0.3355,
+      0.4104
+    ],
+    "backtest_gain_lag_backlog": 0.0373,
+    "backtest_ci_lag_backlog": [
+      0.0265,
+      0.0482
+    ],
+    "backtest_gain_backlog_naive": 0.3363,
+    "backtest_ci_backlog_naive": [
+      0.2983,
+      0.3761
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.4976,
+      "lag": 0.7853,
+      "backlog_only": 0.7277,
+      "complete_history": 0.8178,
+      "selected": 0.7853
+    },
+    "best_available": 0.7853,
+    "oracle_all": 0.8178,
+    "regret": 0.0,
+    "chosen_fp_per_img": 2.409,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv_s1",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.7376,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3829,
+    "backtest_ci_lag_naive": [
+      0.3399,
+      0.4255
+    ],
+    "backtest_gain_lag_backlog": 0.0565,
+    "backtest_ci_lag_backlog": [
+      0.0427,
+      0.0706
+    ],
+    "backtest_gain_backlog_naive": 0.3264,
+    "backtest_ci_backlog_naive": [
+      0.2814,
+      0.369
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.5036,
+      "lag": 0.78,
+      "backlog_only": 0.7164,
+      "complete_history": 0.8265,
+      "selected": 0.78
+    },
+    "best_available": 0.78,
+    "oracle_all": 0.8265,
+    "regret": 0.0,
+    "chosen_fp_per_img": 2.487,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv_s2",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.757,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3978,
+    "backtest_ci_lag_naive": [
+      0.3577,
+      0.4409
+    ],
+    "backtest_gain_lag_backlog": 0.0399,
+    "backtest_ci_lag_backlog": [
+      0.0289,
+      0.051
+    ],
+    "backtest_gain_backlog_naive": 0.3579,
+    "backtest_ci_backlog_naive": [
+      0.3197,
+      0.4019
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.4983,
+      "lag": 0.7816,
+      "backlog_only": 0.7249,
+      "complete_history": 0.8236,
+      "selected": 0.7816
+    },
+    "best_available": 0.7816,
+    "oracle_all": 0.8236,
+    "regret": 0.0,
+    "chosen_fp_per_img": 2.46,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.826,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.0634,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0051,
+    "backtest_ci_lag_naive": [
+      0.0014,
+      0.0102
+    ],
+    "backtest_gain_lag_backlog": 0.0158,
+    "backtest_ci_lag_backlog": [
+      0.0078,
+      0.0241
+    ],
+    "backtest_gain_backlog_naive": -0.0107,
+    "backtest_ci_backlog_naive": [
+      -0.0183,
+      -0.0041
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.8302,
+      "lag": 0.8438,
+      "backlog_only": 0.8327,
+      "complete_history": 0.8334,
+      "selected": 0.8438
+    },
+    "best_available": 0.8438,
+    "oracle_all": 0.8438,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.507,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv_s1",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.826,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.0687,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0044,
+    "backtest_ci_lag_naive": [
+      0.0014,
+      0.0086
+    ],
+    "backtest_gain_lag_backlog": 0.0144,
+    "backtest_ci_lag_backlog": [
+      0.0065,
+      0.022
+    ],
+    "backtest_gain_backlog_naive": -0.01,
+    "backtest_ci_backlog_naive": [
+      -0.0181,
+      -0.0018
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.8288,
+      "lag": 0.8428,
+      "backlog_only": 0.8273,
+      "complete_history": 0.8268,
+      "selected": 0.8428
+    },
+    "best_available": 0.8428,
+    "oracle_all": 0.8428,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.64,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv_s2",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.826,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.0564,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0081,
+    "backtest_ci_lag_naive": [
+      0.003,
+      0.0145
+    ],
+    "backtest_gain_lag_backlog": 0.0124,
+    "backtest_ci_lag_backlog": [
+      0.0047,
+      0.0216
+    ],
+    "backtest_gain_backlog_naive": -0.0043,
+    "backtest_ci_backlog_naive": [
+      -0.0134,
+      0.005
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.8161,
+      "lag": 0.8364,
+      "backlog_only": 0.8269,
+      "complete_history": 0.8278,
+      "selected": 0.8364
+    },
+    "best_available": 0.8364,
+    "oracle_all": 0.8364,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.456,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.9122,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3765,
+    "backtest_ci_lag_naive": [
+      0.3377,
+      0.4156
+    ],
+    "backtest_gain_lag_backlog": 0.0256,
+    "backtest_ci_lag_backlog": [
+      0.0168,
+      0.0349
+    ],
+    "backtest_gain_backlog_naive": 0.3509,
+    "backtest_ci_backlog_naive": [
+      0.313,
+      0.3915
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.4976,
+      "lag": 0.7773,
+      "backlog_only": 0.728,
+      "complete_history": 0.8178,
+      "selected": 0.7773
+    },
+    "best_available": 0.7773,
+    "oracle_all": 0.8178,
+    "regret": 0.0,
+    "chosen_fp_per_img": 2.609,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv_s1",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.7397,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3833,
+    "backtest_ci_lag_naive": [
+      0.3441,
+      0.4262
+    ],
+    "backtest_gain_lag_backlog": 0.0443,
+    "backtest_ci_lag_backlog": [
+      0.0321,
+      0.0565
+    ],
+    "backtest_gain_backlog_naive": 0.339,
+    "backtest_ci_backlog_naive": [
+      0.3,
+      0.3766
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.5036,
+      "lag": 0.7799,
+      "backlog_only": 0.7164,
+      "complete_history": 0.8265,
+      "selected": 0.7799
+    },
+    "best_available": 0.7799,
+    "oracle_all": 0.8265,
+    "regret": 0.0,
+    "chosen_fp_per_img": 2.489,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv_s2",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.419,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 3.6728,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.3832,
+    "backtest_ci_lag_naive": [
+      0.3428,
+      0.4281
+    ],
+    "backtest_gain_lag_backlog": 0.0324,
+    "backtest_ci_lag_backlog": [
+      0.0215,
+      0.0425
+    ],
+    "backtest_gain_backlog_naive": 0.3508,
+    "backtest_ci_backlog_naive": [
+      0.3108,
+      0.3955
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.4983,
+      "lag": 0.7908,
+      "backlog_only": 0.7249,
+      "complete_history": 0.8236,
+      "selected": 0.7908
+    },
+    "best_available": 0.7908,
+    "oracle_all": 0.8236,
+    "regret": 0.0,
+    "chosen_fp_per_img": 2.26,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.836,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.0523,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0014,
+    "backtest_ci_lag_naive": [
+      0.0,
+      0.0037
+    ],
+    "backtest_gain_lag_backlog": 0.0079,
+    "backtest_ci_lag_backlog": [
+      -0.0002,
+      0.0157
+    ],
+    "backtest_gain_backlog_naive": -0.0065,
+    "backtest_ci_backlog_naive": [
+      -0.015,
+      0.0018
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.8056,
+      "lag": 0.8257,
+      "backlog_only": 0.8382,
+      "complete_history": 0.8437,
+      "selected": 0.8056
+    },
+    "best_available": 0.8382,
+    "oracle_all": 0.8437,
+    "regret": 0.0326,
+    "chosen_fp_per_img": 0.293,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv_s1",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.836,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.0423,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0007,
+    "backtest_ci_lag_naive": [
+      -0.0014,
+      0.0035
+    ],
+    "backtest_gain_lag_backlog": 0.0128,
+    "backtest_ci_lag_backlog": [
+      0.0059,
+      0.0203
+    ],
+    "backtest_gain_backlog_naive": -0.0121,
+    "backtest_ci_backlog_naive": [
+      -0.0204,
+      -0.0047
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.8255,
+      "lag": 0.8366,
+      "backlog_only": 0.8343,
+      "complete_history": 0.8359,
+      "selected": 0.8255
+    },
+    "best_available": 0.8366,
+    "oracle_all": 0.8366,
+    "regret": 0.0111,
+    "chosen_fp_per_img": 0.398,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "dp",
+    "model": "frcnn",
+    "seed": "_tv_s2",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.836,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.0582,
+    "budget": 1.1008,
+    "backtest_gain_lag_naive": 0.0042,
+    "backtest_ci_lag_naive": [
+      0.0007,
+      0.0084
+    ],
+    "backtest_gain_lag_backlog": 0.0114,
+    "backtest_ci_lag_backlog": [
+      0.0042,
+      0.0198
+    ],
+    "backtest_gain_backlog_naive": -0.0072,
+    "backtest_ci_backlog_naive": [
+      -0.0163,
+      0.0008
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.8143,
+      "lag": 0.8424,
+      "backlog_only": 0.8364,
+      "complete_history": 0.8367,
+      "selected": 0.8424
+    },
+    "best_available": 0.8424,
+    "oracle_all": 0.8424,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.431,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s0",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.4583,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.2963,
+    "backtest_ci_lag_naive": [
+      0.2311,
+      0.3724
+    ],
+    "backtest_gain_lag_backlog": -0.025,
+    "backtest_ci_lag_backlog": [
+      -0.0454,
+      -0.0014
+    ],
+    "backtest_gain_backlog_naive": 0.3213,
+    "backtest_ci_backlog_naive": [
+      0.2523,
+      0.3874
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.3758,
+      "lag": 0.7397,
+      "backlog_only": 0.7502,
+      "complete_history": 0.7419,
+      "selected": 0.7502
+    },
+    "best_available": 0.7502,
+    "oracle_all": 0.7502,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.518,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s1",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.24,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.3379,
+    "backtest_ci_lag_naive": [
+      0.266,
+      0.4177
+    ],
+    "backtest_gain_lag_backlog": -0.0119,
+    "backtest_ci_lag_backlog": [
+      -0.0259,
+      0.0039
+    ],
+    "backtest_gain_backlog_naive": 0.3499,
+    "backtest_ci_backlog_naive": [
+      0.2689,
+      0.4236
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4482,
+      "lag": 0.733,
+      "backlog_only": 0.7503,
+      "complete_history": 0.7419,
+      "selected": 0.7503
+    },
+    "best_available": 0.7503,
+    "oracle_all": 0.7503,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.543,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s2",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.1346,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.3049,
+    "backtest_ci_lag_naive": [
+      0.2327,
+      0.3892
+    ],
+    "backtest_gain_lag_backlog": -0.0223,
+    "backtest_ci_lag_backlog": [
+      -0.0412,
+      -0.0001
+    ],
+    "backtest_gain_backlog_naive": 0.3272,
+    "backtest_ci_backlog_naive": [
+      0.2499,
+      0.4073
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4146,
+      "lag": 0.726,
+      "backlog_only": 0.7405,
+      "complete_history": 0.7354,
+      "selected": 0.7405
+    },
+    "best_available": 0.7405,
+    "oracle_all": 0.7405,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.473,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s0",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.4931,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0596,
+    "backtest_ci_lag_naive": [
+      0.0148,
+      0.1083
+    ],
+    "backtest_gain_lag_backlog": -0.0018,
+    "backtest_ci_lag_backlog": [
+      -0.0104,
+      0.0074
+    ],
+    "backtest_gain_backlog_naive": 0.0614,
+    "backtest_ci_backlog_naive": [
+      0.019,
+      0.1096
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.7151,
+      "lag": 0.7737,
+      "backlog_only": 0.7765,
+      "complete_history": 0.7673,
+      "selected": 0.7765
+    },
+    "best_available": 0.7765,
+    "oracle_all": 0.7765,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.387,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s1",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.7054,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0392,
+    "backtest_ci_lag_naive": [
+      -0.0029,
+      0.0906
+    ],
+    "backtest_gain_lag_backlog": -0.0064,
+    "backtest_ci_lag_backlog": [
+      -0.0244,
+      0.0114
+    ],
+    "backtest_gain_backlog_naive": 0.0455,
+    "backtest_ci_backlog_naive": [
+      0.0082,
+      0.0829
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.7224,
+      "lag": 0.7739,
+      "backlog_only": 0.7841,
+      "complete_history": 0.7794,
+      "selected": 0.7841
+    },
+    "best_available": 0.7841,
+    "oracle_all": 0.7841,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.454,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s2",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.4604,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0222,
+    "backtest_ci_lag_naive": [
+      -0.0163,
+      0.059
+    ],
+    "backtest_gain_lag_backlog": 0.0065,
+    "backtest_ci_lag_backlog": [
+      -0.0096,
+      0.025
+    ],
+    "backtest_gain_backlog_naive": 0.0157,
+    "backtest_ci_backlog_naive": [
+      -0.0127,
+      0.0451
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.7091,
+      "lag": 0.7779,
+      "backlog_only": 0.7704,
+      "complete_history": 0.7692,
+      "selected": 0.7091
+    },
+    "best_available": 0.7779,
+    "oracle_all": 0.7779,
+    "regret": 0.0688,
+    "chosen_fp_per_img": 0.07,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s0",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.5625,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.3031,
+    "backtest_ci_lag_naive": [
+      0.2279,
+      0.3807
+    ],
+    "backtest_gain_lag_backlog": -0.0141,
+    "backtest_ci_lag_backlog": [
+      -0.0434,
+      0.0159
+    ],
+    "backtest_gain_backlog_naive": 0.3172,
+    "backtest_ci_backlog_naive": [
+      0.2464,
+      0.3844
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.3758,
+      "lag": 0.7376,
+      "backlog_only": 0.7425,
+      "complete_history": 0.7419,
+      "selected": 0.7425
+    },
+    "best_available": 0.7425,
+    "oracle_all": 0.7425,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.43,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s1",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.551,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.2903,
+    "backtest_ci_lag_naive": [
+      0.2152,
+      0.3699
+    ],
+    "backtest_gain_lag_backlog": -0.0109,
+    "backtest_ci_lag_backlog": [
+      -0.0381,
+      0.0208
+    ],
+    "backtest_gain_backlog_naive": 0.3012,
+    "backtest_ci_backlog_naive": [
+      0.2245,
+      0.3777
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4482,
+      "lag": 0.7214,
+      "backlog_only": 0.7488,
+      "complete_history": 0.7419,
+      "selected": 0.7488
+    },
+    "best_available": 0.7488,
+    "oracle_all": 0.7488,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.46,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s2",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.4,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.2985,
+    "backtest_ci_lag_naive": [
+      0.219,
+      0.3853
+    ],
+    "backtest_gain_lag_backlog": -0.0154,
+    "backtest_ci_lag_backlog": [
+      -0.036,
+      0.0062
+    ],
+    "backtest_gain_backlog_naive": 0.3139,
+    "backtest_ci_backlog_naive": [
+      0.2368,
+      0.3968
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4146,
+      "lag": 0.7146,
+      "backlog_only": 0.7378,
+      "complete_history": 0.7341,
+      "selected": 0.7378
+    },
+    "best_available": 0.7378,
+    "oracle_all": 0.7378,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.473,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s0",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.709,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0826,
+    "backtest_ci_lag_naive": [
+      0.0355,
+      0.1311
+    ],
+    "backtest_gain_lag_backlog": 0.0137,
+    "backtest_ci_lag_backlog": [
+      -0.0081,
+      0.0358
+    ],
+    "backtest_gain_backlog_naive": 0.0689,
+    "backtest_ci_backlog_naive": [
+      0.027,
+      0.1165
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.6966,
+      "lag": 0.7626,
+      "backlog_only": 0.7863,
+      "complete_history": 0.7714,
+      "selected": 0.7863
+    },
+    "best_available": 0.7863,
+    "oracle_all": 0.7863,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.442,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s1",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.6304,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0444,
+    "backtest_ci_lag_naive": [
+      0.0094,
+      0.0843
+    ],
+    "backtest_gain_lag_backlog": -0.0052,
+    "backtest_ci_lag_backlog": [
+      -0.0218,
+      0.0107
+    ],
+    "backtest_gain_backlog_naive": 0.0496,
+    "backtest_ci_backlog_naive": [
+      0.0144,
+      0.0884
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.6997,
+      "lag": 0.7699,
+      "backlog_only": 0.7662,
+      "complete_history": 0.7649,
+      "selected": 0.7662
+    },
+    "best_available": 0.7699,
+    "oracle_all": 0.7699,
+    "regret": 0.0037,
+    "chosen_fp_per_img": 0.396,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8n",
+    "seed": "_s2",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.5594,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0548,
+    "backtest_ci_lag_naive": [
+      0.0079,
+      0.0992
+    ],
+    "backtest_gain_lag_backlog": 0.0073,
+    "backtest_ci_lag_backlog": [
+      -0.0123,
+      0.0279
+    ],
+    "backtest_gain_backlog_naive": 0.0475,
+    "backtest_ci_backlog_naive": [
+      0.0075,
+      0.0907
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.704,
+      "lag": 0.7683,
+      "backlog_only": 0.7635,
+      "complete_history": 0.759,
+      "selected": 0.7635
+    },
+    "best_available": 0.7683,
+    "oracle_all": 0.7683,
+    "regret": 0.0048,
+    "chosen_fp_per_img": 0.372,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.4468,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.3628,
+    "backtest_ci_lag_naive": [
+      0.2927,
+      0.4508
+    ],
+    "backtest_gain_lag_backlog": -0.0053,
+    "backtest_ci_lag_backlog": [
+      -0.0312,
+      0.0238
+    ],
+    "backtest_gain_backlog_naive": 0.3682,
+    "backtest_ci_backlog_naive": [
+      0.2912,
+      0.4411
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.3939,
+      "lag": 0.7427,
+      "backlog_only": 0.7552,
+      "complete_history": 0.7482,
+      "selected": 0.7552
+    },
+    "best_available": 0.7552,
+    "oracle_all": 0.7552,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.409,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s_s1",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.3333,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.3065,
+    "backtest_ci_lag_naive": [
+      0.2325,
+      0.3844
+    ],
+    "backtest_gain_lag_backlog": -0.0202,
+    "backtest_ci_lag_backlog": [
+      -0.0429,
+      0.0035
+    ],
+    "backtest_gain_backlog_naive": 0.3266,
+    "backtest_ci_backlog_naive": [
+      0.2547,
+      0.4032
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4524,
+      "lag": 0.7505,
+      "backlog_only": 0.7605,
+      "complete_history": 0.7451,
+      "selected": 0.7605
+    },
+    "best_available": 0.7605,
+    "oracle_all": 0.7605,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.409,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s_s2",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.4255,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.3915,
+    "backtest_ci_lag_naive": [
+      0.3224,
+      0.4766
+    ],
+    "backtest_gain_lag_backlog": 0.0016,
+    "backtest_ci_lag_backlog": [
+      -0.0231,
+      0.0283
+    ],
+    "backtest_gain_backlog_naive": 0.3898,
+    "backtest_ci_backlog_naive": [
+      0.3177,
+      0.4638
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.3758,
+      "lag": 0.7561,
+      "backlog_only": 0.756,
+      "complete_history": 0.7494,
+      "selected": 0.756
+    },
+    "best_available": 0.7561,
+    "oracle_all": 0.7561,
+    "regret": 0.0001,
+    "chosen_fp_per_img": 0.424,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.5603,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0474,
+    "backtest_ci_lag_naive": [
+      0.0079,
+      0.0884
+    ],
+    "backtest_gain_lag_backlog": -0.0019,
+    "backtest_ci_lag_backlog": [
+      -0.0126,
+      0.0096
+    ],
+    "backtest_gain_backlog_naive": 0.0493,
+    "backtest_ci_backlog_naive": [
+      0.0088,
+      0.0941
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.7162,
+      "lag": 0.7723,
+      "backlog_only": 0.7713,
+      "complete_history": 0.7642,
+      "selected": 0.7713
+    },
+    "best_available": 0.7723,
+    "oracle_all": 0.7723,
+    "regret": 0.001,
+    "chosen_fp_per_img": 0.518,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s_s1",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.4857,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0614,
+    "backtest_ci_lag_naive": [
+      0.0257,
+      0.1014
+    ],
+    "backtest_gain_lag_backlog": -0.0041,
+    "backtest_ci_lag_backlog": [
+      -0.0121,
+      0.0032
+    ],
+    "backtest_gain_backlog_naive": 0.0655,
+    "backtest_ci_backlog_naive": [
+      0.027,
+      0.1045
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.7025,
+      "lag": 0.768,
+      "backlog_only": 0.7733,
+      "complete_history": 0.7686,
+      "selected": 0.7733
+    },
+    "best_available": 0.7733,
+    "oracle_all": 0.7733,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.381,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s_s2",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.5143,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0252,
+    "backtest_ci_lag_naive": [
+      -0.0083,
+      0.0618
+    ],
+    "backtest_gain_lag_backlog": 0.0167,
+    "backtest_ci_lag_backlog": [
+      -0.0006,
+      0.0366
+    ],
+    "backtest_gain_backlog_naive": 0.0085,
+    "backtest_ci_backlog_naive": [
+      -0.0194,
+      0.0365
+    ],
+    "chosen": "naive",
+    "f1": {
+      "naive": 0.7339,
+      "lag": 0.7713,
+      "backlog_only": 0.7735,
+      "complete_history": 0.7738,
+      "selected": 0.7339
+    },
+    "best_available": 0.7735,
+    "oracle_all": 0.7738,
+    "regret": 0.0396,
+    "chosen_fp_per_img": 0.122,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.9773,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.2998,
+    "backtest_ci_lag_naive": [
+      0.2243,
+      0.375
+    ],
+    "backtest_gain_lag_backlog": -0.0007,
+    "backtest_ci_lag_backlog": [
+      -0.0363,
+      0.0371
+    ],
+    "backtest_gain_backlog_naive": 0.3006,
+    "backtest_ci_backlog_naive": [
+      0.2358,
+      0.3752
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.3939,
+      "lag": 0.731,
+      "backlog_only": 0.7538,
+      "complete_history": 0.7482,
+      "selected": 0.7538
+    },
+    "best_available": 0.7538,
+    "oracle_all": 0.7538,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.381,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s_s1",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 4.9556,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.2971,
+    "backtest_ci_lag_naive": [
+      0.2203,
+      0.3804
+    ],
+    "backtest_gain_lag_backlog": -0.0217,
+    "backtest_ci_lag_backlog": [
+      -0.0463,
+      0.0071
+    ],
+    "backtest_gain_backlog_naive": 0.3188,
+    "backtest_ci_backlog_naive": [
+      0.2497,
+      0.3952
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4239,
+      "lag": 0.7155,
+      "backlog_only": 0.7603,
+      "complete_history": 0.7541,
+      "selected": 0.7603
+    },
+    "best_available": 0.7603,
+    "oracle_all": 0.7603,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.399,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s_s2",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 5.1364,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.2503,
+    "backtest_ci_lag_naive": [
+      0.168,
+      0.3334
+    ],
+    "backtest_gain_lag_backlog": -0.0177,
+    "backtest_ci_lag_backlog": [
+      -0.0446,
+      0.0171
+    ],
+    "backtest_gain_backlog_naive": 0.2681,
+    "backtest_ci_backlog_naive": [
+      0.1891,
+      0.3469
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4331,
+      "lag": 0.7079,
+      "backlog_only": 0.7484,
+      "complete_history": 0.7409,
+      "selected": 0.7484
+    },
+    "best_available": 0.7484,
+    "oracle_all": 0.7484,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.473,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.5845,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0822,
+    "backtest_ci_lag_naive": [
+      0.0344,
+      0.1367
+    ],
+    "backtest_gain_lag_backlog": -0.0056,
+    "backtest_ci_lag_backlog": [
+      -0.0174,
+      0.0061
+    ],
+    "backtest_gain_backlog_naive": 0.0879,
+    "backtest_ci_backlog_naive": [
+      0.0389,
+      0.1372
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.6981,
+      "lag": 0.774,
+      "backlog_only": 0.7812,
+      "complete_history": 0.7787,
+      "selected": 0.7812
+    },
+    "best_available": 0.7812,
+    "oracle_all": 0.7812,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.442,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s_s1",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.6397,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.1259,
+    "backtest_ci_lag_naive": [
+      0.0795,
+      0.18
+    ],
+    "backtest_gain_lag_backlog": 0.022,
+    "backtest_ci_lag_backlog": [
+      0.0019,
+      0.0451
+    ],
+    "backtest_gain_backlog_naive": 0.104,
+    "backtest_ci_backlog_naive": [
+      0.0646,
+      0.1494
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.71,
+      "lag": 0.7614,
+      "backlog_only": 0.7687,
+      "complete_history": 0.7632,
+      "selected": 0.7614
+    },
+    "best_available": 0.7687,
+    "oracle_all": 0.7687,
+    "regret": 0.0073,
+    "chosen_fp_per_img": 0.646,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "yolov8s",
+    "seed": "_y8s_s2",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 101,
+    "n_backlog_test": 99,
+    "rho_train": 1.6842,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0508,
+    "backtest_ci_lag_naive": [
+      0.0101,
+      0.0971
+    ],
+    "backtest_gain_lag_backlog": 0.0115,
+    "backtest_ci_lag_backlog": [
+      -0.0106,
+      0.0331
+    ],
+    "backtest_gain_backlog_naive": 0.0394,
+    "backtest_ci_backlog_naive": [
+      0.0042,
+      0.0742
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.7041,
+      "lag": 0.7592,
+      "backlog_only": 0.7707,
+      "complete_history": 0.7667,
+      "selected": 0.7707
+    },
+    "best_available": 0.7707,
+    "oracle_all": 0.7707,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.381,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 6.2791,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.4364,
+    "backtest_ci_lag_naive": [
+      0.363,
+      0.5095
+    ],
+    "backtest_gain_lag_backlog": -0.1667,
+    "backtest_ci_lag_backlog": [
+      -0.2022,
+      -0.1287
+    ],
+    "backtest_gain_backlog_naive": 0.603,
+    "backtest_ci_backlog_naive": [
+      0.5217,
+      0.6876
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4327,
+      "lag": 0.6769,
+      "backlog_only": 0.8005,
+      "complete_history": 0.8041,
+      "selected": 0.8005
+    },
+    "best_available": 0.8005,
+    "oracle_all": 0.8041,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.418,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv_s1",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 6.2727,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.48,
+    "backtest_ci_lag_naive": [
+      0.4124,
+      0.5463
+    ],
+    "backtest_gain_lag_backlog": -0.1559,
+    "backtest_ci_lag_backlog": [
+      -0.1884,
+      -0.1193
+    ],
+    "backtest_gain_backlog_naive": 0.6359,
+    "backtest_ci_backlog_naive": [
+      0.5679,
+      0.7027
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4437,
+      "lag": 0.6633,
+      "backlog_only": 0.7801,
+      "complete_history": 0.7808,
+      "selected": 0.7801
+    },
+    "best_available": 0.7801,
+    "oracle_all": 0.7808,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.591,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv_s2",
+    "mode": "longtail",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 6.4048,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.4738,
+    "backtest_ci_lag_naive": [
+      0.4058,
+      0.5419
+    ],
+    "backtest_gain_lag_backlog": -0.1608,
+    "backtest_ci_lag_backlog": [
+      -0.2022,
+      -0.12
+    ],
+    "backtest_gain_backlog_naive": 0.6347,
+    "backtest_ci_backlog_naive": [
+      0.5636,
+      0.7011
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4043,
+      "lag": 0.671,
+      "backlog_only": 0.8028,
+      "complete_history": 0.8052,
+      "selected": 0.8028
+    },
+    "best_available": 0.8028,
+    "oracle_all": 0.8052,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.378,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.5628,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0477,
+    "backtest_ci_lag_naive": [
+      0.0166,
+      0.0789
+    ],
+    "backtest_gain_lag_backlog": 0.0186,
+    "backtest_ci_lag_backlog": [
+      0.0071,
+      0.0326
+    ],
+    "backtest_gain_backlog_naive": 0.0291,
+    "backtest_ci_backlog_naive": [
+      -0.0045,
+      0.0649
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.7535,
+      "lag": 0.8068,
+      "backlog_only": 0.8005,
+      "complete_history": 0.8034,
+      "selected": 0.8068
+    },
+    "best_available": 0.8068,
+    "oracle_all": 0.8068,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.442,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv_s1",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.6158,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0858,
+    "backtest_ci_lag_naive": [
+      0.0523,
+      0.119
+    ],
+    "backtest_gain_lag_backlog": 0.0168,
+    "backtest_ci_lag_backlog": [
+      0.0034,
+      0.0319
+    ],
+    "backtest_gain_backlog_naive": 0.0689,
+    "backtest_ci_backlog_naive": [
+      0.0286,
+      0.1122
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.7158,
+      "lag": 0.7992,
+      "backlog_only": 0.7918,
+      "complete_history": 0.8003,
+      "selected": 0.7992
+    },
+    "best_available": 0.7992,
+    "oracle_all": 0.8003,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.43,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv_s2",
+    "mode": "longtail",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.6826,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0838,
+    "backtest_ci_lag_naive": [
+      0.0415,
+      0.1293
+    ],
+    "backtest_gain_lag_backlog": 0.0018,
+    "backtest_ci_lag_backlog": [
+      0.0,
+      0.0057
+    ],
+    "backtest_gain_backlog_naive": 0.082,
+    "backtest_ci_backlog_naive": [
+      0.036,
+      0.133
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.7202,
+      "lag": 0.8048,
+      "backlog_only": 0.8029,
+      "complete_history": 0.8011,
+      "selected": 0.8029
+    },
+    "best_available": 0.8048,
+    "oracle_all": 0.8048,
+    "regret": 0.0019,
+    "chosen_fp_per_img": 0.473,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 6.2093,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.4251,
+    "backtest_ci_lag_naive": [
+      0.3484,
+      0.4981
+    ],
+    "backtest_gain_lag_backlog": -0.1831,
+    "backtest_ci_lag_backlog": [
+      -0.2136,
+      -0.1524
+    ],
+    "backtest_gain_backlog_naive": 0.6082,
+    "backtest_ci_backlog_naive": [
+      0.5213,
+      0.689
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4327,
+      "lag": 0.6804,
+      "backlog_only": 0.7963,
+      "complete_history": 0.8041,
+      "selected": 0.7963
+    },
+    "best_available": 0.7963,
+    "oracle_all": 0.8041,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.497,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv_s1",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 5.9535,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.5181,
+    "backtest_ci_lag_naive": [
+      0.4524,
+      0.5842
+    ],
+    "backtest_gain_lag_backlog": -0.166,
+    "backtest_ci_lag_backlog": [
+      -0.2024,
+      -0.1323
+    ],
+    "backtest_gain_backlog_naive": 0.6841,
+    "backtest_ci_backlog_naive": [
+      0.6217,
+      0.748
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4437,
+      "lag": 0.6795,
+      "backlog_only": 0.7834,
+      "complete_history": 0.7808,
+      "selected": 0.7834
+    },
+    "best_available": 0.7834,
+    "oracle_all": 0.7834,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.473,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv_s2",
+    "mode": "uniform",
+    "round": 0,
+    "t": 0,
+    "phi": 0.397,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 5.6889,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.5663,
+    "backtest_ci_lag_naive": [
+      0.5048,
+      0.6254
+    ],
+    "backtest_gain_lag_backlog": -0.125,
+    "backtest_ci_lag_backlog": [
+      -0.1541,
+      -0.0958
+    ],
+    "backtest_gain_backlog_naive": 0.6913,
+    "backtest_ci_backlog_naive": [
+      0.6327,
+      0.7535
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.4043,
+      "lag": 0.7074,
+      "backlog_only": 0.8028,
+      "complete_history": 0.8052,
+      "selected": 0.8028
+    },
+    "best_available": 0.8028,
+    "oracle_all": 0.8052,
+    "regret": 0.0,
+    "chosen_fp_per_img": 0.378,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.3425,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0642,
+    "backtest_ci_lag_naive": [
+      0.0384,
+      0.0923
+    ],
+    "backtest_gain_lag_backlog": 0.019,
+    "backtest_ci_lag_backlog": [
+      -0.0028,
+      0.0415
+    ],
+    "backtest_gain_backlog_naive": 0.0452,
+    "backtest_ci_backlog_naive": [
+      0.0092,
+      0.0839
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.7316,
+      "lag": 0.802,
+      "backlog_only": 0.7862,
+      "complete_history": 0.7977,
+      "selected": 0.7862
+    },
+    "best_available": 0.802,
+    "oracle_all": 0.802,
+    "regret": 0.0158,
+    "chosen_fp_per_img": 0.598,
+    "chosen_over_budget": true
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv_s1",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.341,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.08,
+    "backtest_ci_lag_naive": [
+      0.0471,
+      0.113
+    ],
+    "backtest_gain_lag_backlog": 0.0451,
+    "backtest_ci_lag_backlog": [
+      0.0207,
+      0.0679
+    ],
+    "backtest_gain_backlog_naive": 0.0349,
+    "backtest_ci_backlog_naive": [
+      -0.0041,
+      0.0793
+    ],
+    "chosen": "lag",
+    "f1": {
+      "naive": 0.7241,
+      "lag": 0.7957,
+      "backlog_only": 0.7971,
+      "complete_history": 0.8058,
+      "selected": 0.7957
+    },
+    "best_available": 0.7971,
+    "oracle_all": 0.8058,
+    "regret": 0.0014,
+    "chosen_fp_per_img": 0.293,
+    "chosen_over_budget": false
+  },
+  {
+    "dataset": "neus",
+    "model": "frcnn",
+    "seed": "_tv_s2",
+    "mode": "uniform",
+    "round": 4,
+    "t": 28,
+    "phi": 0.833,
+    "n_backlog_train": 100,
+    "n_backlog_test": 100,
+    "rho_train": 1.3242,
+    "budget": 0.3748,
+    "backtest_gain_lag_naive": 0.0743,
+    "backtest_ci_lag_naive": [
+      0.0507,
+      0.101
+    ],
+    "backtest_gain_lag_backlog": 0.0263,
+    "backtest_ci_lag_backlog": [
+      -0.0029,
+      0.054
+    ],
+    "backtest_gain_backlog_naive": 0.048,
+    "backtest_ci_backlog_naive": [
+      0.0108,
+      0.0889
+    ],
+    "chosen": "backlog_only",
+    "f1": {
+      "naive": 0.7148,
+      "lag": 0.7843,
+      "backlog_only": 0.782,
+      "complete_history": 0.7941,
+      "selected": 0.782
+    },
+    "best_available": 0.7843,
+    "oracle_all": 0.7941,
+    "regret": 0.0023,
+    "chosen_fp_per_img": 0.604,
+    "chosen_over_budget": true
+  }
+]

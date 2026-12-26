@@ -1,0 +1,123 @@
+{
+ "budget": 0.0198,
+ "test_density": 0.1235,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "agg": {
+  "longtail": {
+   "r0": {
+    "naive": {
+     "f1_mean": 0.2318,
+     "f1_sd": 0.1032,
+     "fp_mean": 0.003
+    },
+    "lag": {
+     "f1_mean": 0.495,
+     "f1_sd": 0.0696,
+     "fp_mean": 0.006
+    },
+    "oracle": {
+     "f1_mean": 0.7045,
+     "f1_sd": 0.1866,
+     "fp_mean": 0.009
+    },
+    "hist_only": {
+     "f1_mean": 0.8739,
+     "f1_sd": 0.043,
+     "fp_mean": 0.015
+    },
+    "backlog_only": {
+     "f1_mean": 0.8861,
+     "f1_sd": 0.0412,
+     "fp_mean": 0.026
+    }
+   },
+   "r4": {
+    "naive": {
+     "f1_mean": 0.4415,
+     "f1_sd": 0.1786,
+     "fp_mean": 0.005
+    },
+    "lag": {
+     "f1_mean": 0.7533,
+     "f1_sd": 0.1349,
+     "fp_mean": 0.009
+    },
+    "oracle": {
+     "f1_mean": 0.7045,
+     "f1_sd": 0.1866,
+     "fp_mean": 0.009
+    },
+    "hist_only": {
+     "f1_mean": 0.8739,
+     "f1_sd": 0.043,
+     "fp_mean": 0.015
+    },
+    "backlog_only": {
+     "f1_mean": 0.8861,
+     "f1_sd": 0.0412,
+     "fp_mean": 0.026
+    }
+   }
+  },
+  "uniform": {
+   "r0": {
+    "naive": {
+     "f1_mean": 0.2318,
+     "f1_sd": 0.1032,
+     "fp_mean": 0.003
+    },
+    "lag": {
+     "f1_mean": 0.495,
+     "f1_sd": 0.0696,
+     "fp_mean": 0.006
+    },
+    "oracle": {
+     "f1_mean": 0.7045,
+     "f1_sd": 0.1866,
+     "fp_mean": 0.009
+    },
+    "hist_only": {
+     "f1_mean": 0.8739,
+     "f1_sd": 0.043,
+     "fp_mean": 0.015
+    },
+    "backlog_only": {
+     "f1_mean": 0.8861,
+     "f1_sd": 0.0412,
+     "fp_mean": 0.026
+    }
+   },
+   "r4": {
+    "naive": {
+     "f1_mean": 0.3811,
+     "f1_sd": 0.1263,
+     "fp_mean": 0.003
+    },
+    "lag": {
+     "f1_mean": 0.5429,
+     "f1_sd": 0.0502,
+     "fp_mean": 0.005
+    },
+    "oracle": {
+     "f1_mean": 0.7045,
+     "f1_sd": 0.1866,
+     "fp_mean": 0.009
+    },
+    "hist_only": {
+     "f1_mean": 0.8739,
+     "f1_sd": 0.043,
+     "fp_mean": 0.015
+    },
+    "backlog_only": {
+     "f1_mean": 0.8861,
+     "f1_sd": 0.0412,
+     "fp_mean": 0.026
+    }
+   }
+  }
+ }
+}

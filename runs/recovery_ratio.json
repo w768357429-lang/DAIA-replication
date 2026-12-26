@@ -1,0 +1,156 @@
+{
+ "cells": {
+  "DeepPCB|frcnn|longtail|r0": {
+   "ratio_mean": 0.869,
+   "ratio_std": 0.013,
+   "n": 3,
+   "headroom": 0.349,
+   "gain": 0.303
+  },
+  "DeepPCB|frcnn|longtail|r4": {
+   "ratio_mean": 0.974,
+   "ratio_std": 0.06,
+   "n": 2,
+   "headroom": 0.032,
+   "gain": 0.033
+  },
+  "DeepPCB|frcnn|uniform|r0": {
+   "ratio_mean": 0.869,
+   "ratio_std": 0.013,
+   "n": 3,
+   "headroom": 0.349,
+   "gain": 0.303
+  },
+  "DeepPCB|frcnn|uniform|r4": {
+   "ratio_mean": 1.052,
+   "ratio_std": 0.166,
+   "n": 3,
+   "headroom": 0.057,
+   "gain": 0.058
+  },
+  "DeepPCB|yolov8n|longtail|r0": {
+   "ratio_mean": 0.941,
+   "ratio_std": 0.013,
+   "n": 3,
+   "headroom": 0.43,
+   "gain": 0.404
+  },
+  "DeepPCB|yolov8n|uniform|r0": {
+   "ratio_mean": 0.986,
+   "ratio_std": 0.043,
+   "n": 3,
+   "headroom": 0.442,
+   "gain": 0.436
+  },
+  "DeepPCB|yolov8s|longtail|r0": {
+   "ratio_mean": 0.94,
+   "ratio_std": 0.036,
+   "n": 3,
+   "headroom": 0.441,
+   "gain": 0.415
+  },
+  "DeepPCB|yolov8s|uniform|r0": {
+   "ratio_mean": 0.943,
+   "ratio_std": 0.042,
+   "n": 3,
+   "headroom": 0.441,
+   "gain": 0.417
+  },
+  "DeepPCB|yolov8s|uniform|r4": {
+   "ratio_mean": 1.787,
+   "ratio_std": 0.0,
+   "n": 1,
+   "headroom": 0.018,
+   "gain": 0.037
+  },
+  "NEU-DET|frcnn|longtail|r0": {
+   "ratio_mean": 0.694,
+   "ratio_std": 0.016,
+   "n": 3,
+   "headroom": 0.381,
+   "gain": 0.265
+  },
+  "NEU-DET|frcnn|longtail|r4": {
+   "ratio_mean": 0.891,
+   "ratio_std": 0.049,
+   "n": 3,
+   "headroom": 0.08,
+   "gain": 0.071
+  },
+  "NEU-DET|frcnn|uniform|r0": {
+   "ratio_mean": 0.694,
+   "ratio_std": 0.016,
+   "n": 3,
+   "headroom": 0.381,
+   "gain": 0.265
+  },
+  "NEU-DET|frcnn|uniform|r4": {
+   "ratio_mean": 0.964,
+   "ratio_std": 0.067,
+   "n": 3,
+   "headroom": 0.081,
+   "gain": 0.078
+  },
+  "NEU-DET|yolov8n|longtail|r0": {
+   "ratio_mean": 0.967,
+   "ratio_std": 0.025,
+   "n": 3,
+   "headroom": 0.331,
+   "gain": 0.321
+  },
+  "NEU-DET|yolov8n|longtail|r4": {
+   "ratio_mean": 1.068,
+   "ratio_std": 0.026,
+   "n": 3,
+   "headroom": 0.061,
+   "gain": 0.065
+  },
+  "NEU-DET|yolov8n|uniform|r0": {
+   "ratio_mean": 0.968,
+   "ratio_std": 0.024,
+   "n": 3,
+   "headroom": 0.331,
+   "gain": 0.321
+  },
+  "NEU-DET|yolov8n|uniform|r4": {
+   "ratio_mean": 1.069,
+   "ratio_std": 0.112,
+   "n": 3,
+   "headroom": 0.068,
+   "gain": 0.074
+  },
+  "NEU-DET|yolov8s|longtail|r0": {
+   "ratio_mean": 0.971,
+   "ratio_std": 0.017,
+   "n": 3,
+   "headroom": 0.341,
+   "gain": 0.332
+  },
+  "NEU-DET|yolov8s|longtail|r4": {
+   "ratio_mean": 1.028,
+   "ratio_std": 0.03,
+   "n": 3,
+   "headroom": 0.063,
+   "gain": 0.065
+  },
+  "NEU-DET|yolov8s|uniform|r0": {
+   "ratio_mean": 0.927,
+   "ratio_std": 0.032,
+   "n": 3,
+   "headroom": 0.333,
+   "gain": 0.309
+  },
+  "NEU-DET|yolov8s|uniform|r4": {
+   "ratio_mean": 0.984,
+   "ratio_std": 0.044,
+   "n": 3,
+   "headroom": 0.072,
+   "gain": 0.071
+  }
+ },
+ "pooled_mean": 0.953,
+ "pooled_median": 0.952,
+ "pooled_min": 0.684,
+ "pooled_max": 1.787,
+ "n": 60
+}

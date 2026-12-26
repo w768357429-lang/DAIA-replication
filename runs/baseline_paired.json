@@ -1,0 +1,64 @@
+{
+  "dp": {
+    "reported_18_runs": {
+      "n": 18,
+      "mean_diff": 0.032956,
+      "sd_diff": 0.014887,
+      "min_diff": 0.001,
+      "max_diff": 0.0505,
+      "n_positive": 18,
+      "n_negative": 0,
+      "mean_hist": 0.867067,
+      "mean_lag": 0.834111
+    },
+    "independent_15_runs": {
+      "n": 15,
+      "mean_diff": 0.030213,
+      "sd_diff": 0.014794,
+      "min_diff": 0.001,
+      "max_diff": 0.0505,
+      "n_positive": 15,
+      "n_negative": 0
+    },
+    "unique_value_pairs": {
+      "n": 12,
+      "mean_diff": 0.0293,
+      "sd_diff": 0.015806,
+      "min_diff": 0.001,
+      "max_diff": 0.0505,
+      "n_positive": 12,
+      "n_negative": 0
+    }
+  },
+  "neus": {
+    "reported_18_runs": {
+      "n": 18,
+      "mean_diff": 0.047867,
+      "sd_diff": 0.050494,
+      "min_diff": 0.0013,
+      "max_diff": 0.1205,
+      "n_positive": 18,
+      "n_negative": 0,
+      "mean_hist": 0.761278,
+      "mean_lag": 0.713411
+    },
+    "independent_15_runs": {
+      "n": 15,
+      "mean_diff": 0.03414,
+      "sd_diff": 0.043391,
+      "min_diff": 0.0013,
+      "max_diff": 0.1205,
+      "n_positive": 15,
+      "n_negative": 0
+    },
+    "unique_value_pairs": {
+      "n": 12,
+      "mean_diff": 0.04005,
+      "sd_diff": 0.046842,
+      "min_diff": 0.0013,
+      "max_diff": 0.1205,
+      "n_positive": 12,
+      "n_negative": 0
+    }
+  }
+}

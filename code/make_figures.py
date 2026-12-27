@@ -70,8 +70,8 @@ def fig_problem():
     pg = 0.42 + 0.44 * (1 - np.exp(-xg / 2.2))
     ax.annotate("", xy=(xg, 1.0), xytext=(xg, pg),
                 arrowprops=dict(arrowstyle="<->", lw=0.9, color="#8a2f33"))
-    ax.text(xg - 0.18, (1.0 + pg) / 2, "unconfirmed defects\ncount as false alarms",
-            fontsize=8.2, va="center", ha="right", color="#8a2f33")
+    ax.text(1.60, 0.865, "unconfirmed\ndefects count as\nfalse alarms",
+            fontsize=7.6, linespacing=1.12, va="center", ha="center", color="#8a2f33")
     ax.text(0.12, 1.035, "all defects", fontsize=8.2, color="#444444")
     ax.text(5.0, 0.50, r"visible labels  $\varphi(t)$", fontsize=8.2, color="#1f4e85")
     ax.set_xlim(0, 9); ax.set_ylim(0, 1.12)
@@ -192,7 +192,8 @@ def fig_budget():
         ax.plot(ks, ys, marker=mk, ms=3.5, lw=1.2, label=lab)
     ax.axhline(0, color="#666666", lw=0.8, ls="--")
     ax.axvline(0.16, color="#c44e52", lw=1.0, ls=":")
-    ax.text(0.25, 29, "equivalent\noperating point", fontsize=7, color="#c44e52")
+    ax.text(0.172, 38, "equivalent\noperating point", fontsize=6.8, color="#c44e52",
+            ha="left", va="center", linespacing=1.05)
     ax.set_xlabel("budget scaling $k$  ($B=k\\cdot$defects/image)")
     ax.set_ylabel("gain of lag over naive (F1 pts)")
     ax.legend(frameon=False, loc="upper right")

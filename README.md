@@ -4,15 +4,15 @@ Replication material for the manuscript **"When Can You Trust a Detection Thresh
 
 The study examines operating-point maintenance for object detectors when labels are confirmed with delay. Pending defects are counted as false alarms during threshold calibration, biasing the operating point toward over-strict thresholds. The repository contains the experiment and evaluation code, derived split metadata, frozen result JSONs, per-image prediction caches, and figure-generation code used in the paper.
 
-Raw datasets (DeepPCB, NEU-DET, DAGM 2007 Class1), trained model weights, and training logs are not redistributed; they remain available from their original sources. Derived split metadata and prediction caches needed to reproduce the reported tables and figures are included.
+Raw datasets (DeepPCB, NEU-DET, DAGM 2007 Class1), trained model weights, and training logs are not redistributed; they remain available from their original sources. Derived split metadata, YOLO-format label files for the evaluated `test`, `cal`, and `stream` partitions, and prediction caches needed to reproduce the reported tables and figures are included.
 
 ## Repository layout
 
 ```text
 code/                    Experiment, evaluation, and analysis scripts (Python)
 code/code_neu/           NEU-DET variants of the training/evaluation modules
-data/yolo/               DeepPCB derived split.json and meta.json
-data/neu/                NEU-DET derived split.json and meta.json (arrival-order protocol)
+data/yolo/               DeepPCB split.json, meta.json, and labels/{test,cal,stream}/
+data/neu/                NEU-DET split.json, meta.json (arrival-order protocol), and labels/{test,cal,stream}/
 data/neu_s/              NEU-DET stratified split.json and meta.json (protocol S)
 data/dagm/               DAGM 2007 Class1 conversion metadata
 runs/                    Frozen result JSONs used for figures, tables, and claims
@@ -99,7 +99,7 @@ All analysis scripts read cached predictions from `runs/preds/` (DeepPCB) and `r
 | `schedule.json`, `neu_schedule.json`, `neu_s_schedule.json` | Delayed-confirmation schedules for DeepPCB / NEU-DET protocols |
 | `map_from_preds.json`, `figure_source_cells.json`, `recovery_ratio.json` | Parsed intermediate summaries used by figures and tables |
 
-Data split metadata in `data/*/` contains the image stems assigned to calibration, stream, and test partitions, plus per-box metadata used by the delayed-confirmation simulation. Image files and YOLO labels are not included. Prediction caches in `runs/preds/` and `runs/neu_s_preds/` contain per-image detection scores and boxes for the evaluated detectors and seeds.
+Data split metadata in `data/*/` contains the image stems assigned to calibration, stream, and test partitions, plus per-box metadata used by the delayed-confirmation simulation. Image files are not included; the YOLO-format label `.txt` files for the `test`, `cal`, and `stream` partitions of DeepPCB and NEU-DET are included under `data/*/labels/`, so the Quick start scripts run without the raw datasets. Prediction caches in `runs/preds/` and `runs/neu_s_preds/` contain per-image detection scores and boxes for the evaluated detectors and seeds.
 
 ## Full experimental pipeline (requires raw datasets and GPU)
 

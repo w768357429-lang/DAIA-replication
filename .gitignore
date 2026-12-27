@@ -4,12 +4,24 @@ __pycache__/
 .venv/
 venv/
 
-# Raw datasets and generated image/label trees
+# Raw datasets and generated image trees; test/cal/stream label txt are tracked for Quick start
 data/raw/
 data/yolo/images/
-data/yolo/labels/
+data/yolo/labels/*
+!data/yolo/labels/test/
+!data/yolo/labels/test/*.txt
+!data/yolo/labels/cal/
+!data/yolo/labels/cal/*.txt
+!data/yolo/labels/stream/
+!data/yolo/labels/stream/*.txt
 data/neu/images/
-data/neu/labels/
+data/neu/labels/*
+!data/neu/labels/test/
+!data/neu/labels/test/*.txt
+!data/neu/labels/cal/
+!data/neu/labels/cal/*.txt
+!data/neu/labels/stream/
+!data/neu/labels/stream/*.txt
 data/neu_s/images/
 data/neu_s/labels/
 
